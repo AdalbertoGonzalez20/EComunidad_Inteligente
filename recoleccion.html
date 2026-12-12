@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Horario y estado de la recolección de basura en tu sector.">
+  <title>Recolección de basura · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="recoleccion" data-barra="si" data-chat="si">
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <nav class="migaja reveal" aria-label="Ruta de navegación">
+        <a href="servicios.html">← Servicios</a> / <strong>Recolección</strong>
+      </nav>
+      <p class="texto-suave" id="rec-zona"></p>
+
+      <article class="tarjeta cuadro-proxima reveal">
+        <span class="etiqueta etiqueta-verde">Próxima recolección</span>
+        <h1 id="rec-cuando"></h1>
+        <p>Prepare sus residuos de tipo <strong id="rec-tipos"></strong>. <span id="rec-recordatorio"></span></p>
+        <div class="fila">
+          <button class="boton boton-primario" id="btn-recordarme" type="button" aria-pressed="false">⏰ Recordarme</button>
+          <button class="boton boton-contorno" type="button" data-aviso="La guía de residuos no aparece en el diseño Figma; queda pendiente.">ⓘ Guía de residuos</button>
+        </div>
+      </article>
+
+      <section class="tarjeta mapa-camion reveal">
+        <div class="fila-entre">
+          <h2 class="titulo-tarjeta">Ubicación del camión</h2>
+          <span class="etiqueta etiqueta-verde">En ruta</span>
+        </div>
+        <div class="mapa-caja mapa-pequeno" role="img" aria-label="Referencia visual de la ubicación del camión">
+          <span class="pin-camion" aria-hidden="true">🚚</span>
+        </div>
+        <p class="texto-suave">Última actualización: hace 2 mins</p>
+      </section>
+
+      <section class="tarjeta reveal">
+        <div class="fila-entre">
+          <h2 class="titulo-tarjeta">Calendario</h2>
+        </div>
+        <div class="calendario">
+          <h3 id="calendario-titulo"></h3>
+          <div class="calendario-dias" id="calendario-dias"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/recoleccion.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

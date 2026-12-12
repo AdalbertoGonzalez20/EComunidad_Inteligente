@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Juego educativo de memoria sobre los servicios de la comunidad.">
+  <title>Juego educativo · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="juego" data-barra="si" data-chat="si">
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <header class="titulo-pagina reveal">
+        <h1>Juego educativo</h1>
+        <p class="texto-suave">Encuentra las parejas de símbolos de los servicios de tu comunidad.</p>
+      </header>
+
+      <section class="tarjeta reveal">
+        <h2 class="titulo-tarjeta">Instrucciones</h2>
+        <ol class="instrucciones">
+          <li>Pulsa Iniciar para mezclar las cartas.</li>
+          <li>Voltea dos cartas en cada turno.</li>
+          <li>Encuentra todas las parejas en el menor tiempo posible.</li>
+        </ol>
+        <div class="fila-entre">
+          <button class="boton boton-primario" id="btn-iniciar" type="button">Iniciar</button>
+          <button class="boton boton-contorno" id="btn-reiniciar" type="button">Reiniciar</button>
+        </div>
+      </section>
+
+      <section class="marcador reveal" aria-label="Marcador">
+        <p>Parejas: <strong id="contador-pares">0 de 8</strong></p>
+        <p>Movimientos: <strong id="contador-movimientos">0</strong></p>
+        <p>Tiempo: <strong id="tiempo-juego">0 s</strong></p>
+        <p>Mejor tiempo: <strong id="mejor-tiempo">Sin registro</strong></p>
+      </section>
+
+      <p class="retroalimentacion" id="retroalimentacion" role="status">Pulsa Iniciar para comenzar.</p>
+
+      <div class="tablero" id="tablero" aria-label="Tablero del juego"></div>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/juego.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

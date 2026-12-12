@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel de servicios municipales de la comunidad.">
+  <title>Servicios · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="servicios" data-barra="si" data-chat="si">
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <header class="titulo-pagina reveal">
+        <h1>Panel de Servicios</h1>
+        <p class="texto-suave">Accede a los servicios municipales en tiempo real. Gestiona trámites, reporta incidencias y mantén informado sobre la infraestructura de tu comunidad.</p>
+      </header>
+
+      <a class="tarjeta servicio reveal" href="recoleccion.html">
+        <div class="fila-entre"><span class="icono-grande" aria-hidden="true">🗑️</span><span class="etiqueta etiqueta-verde">Ruta activa</span></div>
+        <h2>Recolección de basura</h2>
+        <p class="texto-suave">Consulta el horario de las rutas y el estado del servicio en tiempo real en tu sector.</p>
+        <span class="etiqueta etiqueta-amarilla">Zona Norte</span>
+      </a>
+
+      <div class="rejilla-2">
+        <article class="tarjeta servicio reveal">
+          <span class="icono-grande" aria-hidden="true">💧</span>
+          <h2>Avisos de agua</h2>
+          <p class="texto-suave">Reportes de mantenimiento preventivo y alertas de suministro en tu área local.</p>
+          <span class="etiqueta etiqueta-rojo">⚠ Mantenimiento · Mañana 08:00</span>
+        </article>
+        <article class="tarjeta servicio reveal">
+          <span class="icono-grande" aria-hidden="true">💧</span>
+          <h2>Avisos de agua</h2>
+          <p class="texto-suave">Reportes de mantenimiento preventivo y alertas de suministro en tu área local.</p>
+          <span class="etiqueta etiqueta-rojo">⚠ Mantenimiento · Mañana 08:00</span>
+        </article>
+      </div>
+
+      <a class="tarjeta servicio reveal" href="tienda.html">
+        <span class="icono-grande" aria-hidden="true">🛒</span>
+        <h2>Paquetes y productos</h2>
+        <p class="texto-suave">Consulta los paquetes disponibles, agrégalos al carrito y revisa el resumen de compra.</p>
+      </a>
+
+      <article class="tarjeta tarjeta-chat reveal">
+        <h2>¿No encuentras lo que buscas?</h2>
+        <p>Nuestro centro de atención ciudadana está disponible para asistirte con cualquier duda o servicio adicional.</p>
+        <button class="boton boton-oscuro" type="button" data-abrir-chat>Chat en línea</button>
+      </article>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

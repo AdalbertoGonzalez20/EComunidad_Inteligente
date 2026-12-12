@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Panel de administración · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/componentes.css">
+  <link rel="stylesheet" href="../css/paginas.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="stylesheet" href="../css/escritorio.css">
+</head>
+<body data-pagina="adminPanel" data-barra="no" data-chat="no">
+  <div class="movil admin" id="movil">
+    <header class="admin-cabecera">
+      <strong>Panel de administración</strong>
+      <button class="boton boton-contorno boton-pequeno boton-salir" id="btn-salir-admin" type="button">Salir</button>
+    </header>
+
+    <main class="contenido admin-cuerpo" id="contenido">
+      <nav class="admin-pestanas" role="tablist" aria-label="Secciones del panel">
+        <button class="admin-pestana" data-seccion="resumen" role="tab" aria-selected="true" type="button">Resumen</button>
+        <button class="admin-pestana" data-seccion="productos" role="tab" aria-selected="false" type="button">Productos</button>
+        <button class="admin-pestana" data-seccion="publicaciones" role="tab" aria-selected="false" type="button">Publicaciones</button>
+        <button class="admin-pestana" data-seccion="reportes" role="tab" aria-selected="false" type="button">Reportes</button>
+      </nav>
+
+      <!-- Sección 1: resumen de registros -->
+      <section class="admin-seccion" id="seccion-resumen">
+        <div class="resumen-cifras" id="resumen-cifras"></div>
+      </section>
+
+      <!-- Sección 2: productos, paquetes o servicios (agregar, editar y eliminar) -->
+      <section class="admin-seccion" id="seccion-productos" hidden>
+        <form class="formulario tarjeta" id="form-producto" novalidate>
+          <div class="formulario-encabezado">
+            <h2 id="titulo-form-producto">Agregar producto</h2>
+          </div>
+          <input type="hidden" name="identificador">
+
+          <div class="campo">
+            <label for="prod-nombre">Nombre</label>
+            <input id="prod-nombre" name="nombre" type="text" maxlength="80">
+            <span class="error-campo" data-para="nombre"></span>
+          </div>
+          <div class="campo">
+            <label for="prod-descripcion">Descripción</label>
+            <textarea id="prod-descripcion" name="descripcion" rows="3" maxlength="300"></textarea>
+            <span class="error-campo" data-para="descripcion"></span>
+          </div>
+          <div class="campo">
+            <label for="prod-precio">Precio</label>
+            <input id="prod-precio" name="precio" type="number" min="0" step="0.01">
+            <span class="error-campo" data-para="precio"></span>
+          </div>
+          <div class="campo">
+            <label for="prod-imagen">Imagen (ruta o URL, opcional)</label>
+            <input id="prod-imagen" name="imagen" type="text" placeholder="img/producto.jpg">
+          </div>
+
+          <p class="mensaje-formulario" id="mensaje-producto" role="status" hidden></p>
+          <div class="fila">
+            <button class="boton boton-primario" type="submit">Guardar</button>
+            <button class="boton boton-contorno" id="btn-cancelar-producto" type="button">Cancelar</button>
+          </div>
+        </form>
+
+        <div class="tabla-caja">
+          <table class="tabla">
+            <thead><tr><th>Nombre</th><th>Precio</th><th>Acciones</th></tr></thead>
+            <tbody id="tabla-productos"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Sección 3: publicaciones (noticias, promociones, eventos y anuncios) con estado -->
+      <section class="admin-seccion" id="seccion-publicaciones" hidden>
+        <form class="formulario tarjeta" id="form-publicacion" novalidate>
+          <div class="formulario-encabezado">
+            <h2 id="titulo-form-publicacion">Nueva publicación</h2>
+          </div>
+          <input type="hidden" name="identificador">
+
+          <div class="campo">
+            <label for="pub-titulo">Título</label>
+            <input id="pub-titulo" name="titulo" type="text" maxlength="120">
+            <span class="error-campo" data-para="titulo"></span>
+          </div>
+          <div class="campo">
+            <label for="pub-tipo">Tipo</label>
+            <select id="pub-tipo" name="tipo"></select>
+            <span class="error-campo" data-para="tipo"></span>
+          </div>
+          <div class="campo">
+            <label for="pub-categoria">Categoría</label>
+            <select id="pub-categoria" name="categoria"></select>
+            <span class="error-campo" data-para="categoria"></span>
+          </div>
+          <div class="campo">
+            <label for="pub-descripcion">Descripción</label>
+            <textarea id="pub-descripcion" name="descripcion" rows="4" maxlength="800"></textarea>
+            <span class="error-campo" data-para="descripcion"></span>
+          </div>
+          <div class="campo">
+            <label for="pub-imagen">Imagen (ruta o URL, opcional)</label>
+            <input id="pub-imagen" name="imagen" type="text" placeholder="img/noticia.jpg">
+          </div>
+          <div class="campo">
+            <label for="pub-fecha">Fecha de publicación</label>
+            <input id="pub-fecha" name="fechaPublicacion" type="date">
+            <span class="error-campo" data-para="fechaPublicacion"></span>
+          </div>
+          <div class="campo" id="campo-vigencia" hidden>
+            <label for="pub-vigencia">Fecha de vigencia</label>
+            <input id="pub-vigencia" name="fechaVigencia" type="date">
+          </div>
+          <div class="campo">
+            <label for="pub-estado">Estado</label>
+            <select id="pub-estado" name="estado"></select>
+            <span class="error-campo" data-para="estado"></span>
+          </div>
+          <label class="casilla"><input type="checkbox" name="destacado"> Destacado en Inicio</label>
+
+          <div class="solo-promocion" id="bloque-promocion" hidden>
+            <div class="campo">
+              <label for="pub-precio-regular">Precio regular</label>
+              <input id="pub-precio-regular" name="precioRegular" type="number" min="0" step="0.01">
+              <span class="error-campo" data-para="precioRegular"></span>
+            </div>
+            <div class="campo">
+              <label for="pub-precio-promo">Precio promocional</label>
+              <input id="pub-precio-promo" name="precioPromocional" type="number" min="0" step="0.01">
+              <span class="error-campo" data-para="precioPromocional"></span>
+            </div>
+            <div class="campo">
+              <label for="pub-asociado">Asociada a (producto, destino o servicio)</label>
+              <input id="pub-asociado" name="asociadoA" type="text" maxlength="80">
+            </div>
+          </div>
+
+          <div class="solo-evento" id="bloque-evento" hidden>
+            <div class="campo">
+              <label for="pub-lugar">Lugar</label>
+              <input id="pub-lugar" name="lugar" type="text" maxlength="120">
+              <span class="error-campo" data-para="lugar"></span>
+            </div>
+            <div class="campo">
+              <label for="pub-fecha-hora">Fecha y hora</label>
+              <input id="pub-fecha-hora" name="fechaHora" type="text" maxlength="120" placeholder="Sábado · 10:00 AM">
+              <span class="error-campo" data-para="fechaHora"></span>
+            </div>
+          </div>
+
+          <p class="mensaje-formulario" id="mensaje-publicacion" role="status" hidden></p>
+          <div class="fila">
+            <button class="boton boton-primario" type="submit">Guardar</button>
+            <button class="boton boton-contorno" id="btn-cancelar-publicacion" type="button">Cancelar</button>
+          </div>
+        </form>
+
+        <div class="tabla-caja">
+          <table class="tabla">
+            <thead><tr><th>Título</th><th>Tipo</th><th>Estado</th><th>Fecha</th><th>Acciones</th></tr></thead>
+            <tbody id="tabla-publicaciones"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Sección 4: consulta de reportes de los vecinos -->
+      <section class="admin-seccion" id="seccion-reportes" hidden>
+        <div class="tabla-caja">
+          <table class="tabla">
+            <thead><tr><th>Categoría</th><th>Descripción</th><th>Fecha</th><th>Estado</th></tr></thead>
+            <tbody id="tabla-reportes"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/almacenamiento.js"></script>
+  <script src="../js/validaciones.js"></script>
+  <script src="../js/interfaz.js"></script>
+  <script src="../js/admin-panel.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
