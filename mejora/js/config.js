@@ -15,7 +15,7 @@ CI.config = {
   minimoClave: 6,          // Cantidad minima de letras o numeros para la clave de vecino.
   duracionSlider: 4500,    // Tiempo en milisegundos entre cada imagen del carrusel.
   duracionAviso: 3200,     // Tiempo que permanece visible un aviso flotante.
-  versionDatos: "mejora_v2", // Sirve para actualizar datos viejos guardados de versiones anteriores.
+  versionDatos: "mejora_v3", // Sirve para actualizar datos viejos guardados de versiones anteriores.
 
   // Nombres con los que se guarda cada grupo de datos en el navegador (LocalStorage).
   claves: {

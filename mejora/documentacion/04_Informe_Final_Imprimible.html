@@ -94,12 +94,12 @@
     }
     p { margin: 0 0 10px; text-align: justify; }
     ul, ol { margin: 6px 0 12px; padding-left: 22px; }
-    li { margin-bottom: 4px; }
+    li { margin-bottom: 5px; }
     table {
       width: 100%;
       border-collapse: collapse;
       margin: 12px 0 16px;
-      font-size: 9.8pt;
+      font-size: 9.6pt;
       page-break-inside: avoid;
     }
     th, td {
@@ -203,133 +203,154 @@
 
     <!-- 2. INTRODUCCIÓN -->
     <h2 class="seccion">2. Introducción</h2>
-    <p>El presente informe documenta la investigación, planificación, diseño, desarrollo, pruebas y propuesta de extensión universitaria del proyecto semestral <strong>Comunidad Inteligente</strong>, orientado a las comunidades del <strong>Distrito de Olá, provincia de Coclé</strong>. La iniciativa surge en el marco de la asignatura <em>Desarrollo de Software V</em> bajo la metodología de Aprendizaje Basado en Proyectos (ABP), con el objetivo de atender necesidades reales de información comunitaria, reporte ciudadano, educación ambiental y promoción de emprendedores locales.</p>
-    <p>La solución se construyó utilizando estándares web abiertos (<strong>HTML5</strong>, <strong>CSS3</strong> y <strong>JavaScript</strong> puro) con persistencia en el navegador (<code>localStorage</code> y <code>sessionStorage</code>), diseño responsivo para móviles y escritorio, tienda comunitaria con carrito de compras, juego educativo de memoria, chatbot por palabras clave y un Sistema de Gestión de Contenidos (CMS) protegido.</p>
+    <p>En la actualidad, el acceso oportuno a la información y la comunicación fluida entre los ciudadanos y los servicios de su entorno representan un pilar importante para el desarrollo local. En diversas comunidades, la difusión de avisos, la coordinación de actividades vecinales, el seguimiento de reportes cotidianos y la promoción de emprendedores suelen realizarse por medios dispersos, lo que limita el alcance y la participación de los habitantes.</p>
+    <p>En este contexto surge <strong>Comunidad Inteligente</strong>, un proyecto semestral desarrollado en la asignatura <em>Desarrollo de Software V</em> con un enfoque de investigación aplicada y extensión universitaria. Su propósito es brindar una plataforma web accesible e interactiva que integre en un solo espacio la información comunitaria, la orientación sobre servicios locales, el apoyo al comercio de la zona y herramientas prácticas para mantener los contenidos actualizados.</p>
+    <p>A lo largo de este informe se detallan las fases que guiaron el proyecto, abarcando el diagnóstico inicial de necesidades, la planificación, el diseño de la interfaz, el desarrollo de la plataforma, las pruebas de validación y las conclusiones obtenidas.</p>
 
     <!-- 3. PLANTEAMIENTO DEL PROBLEMA -->
     <h2 class="seccion">3. Planteamiento del problema</h2>
-    <p>En las comunidades del Distrito de Olá, la comunicación de avisos vecinales —como horarios de recolección de desechos sólidos, mantenimientos de agua potable y convocatorias a reuniones— suele depender de medios informales o dispersos. Esto impide que los vecinos reciban la información de manera oportuna.</p>
-    <p>Asimismo, no existe una herramienta digital unificada que permita reportar incidencias comunitarias con ubicación geográfica y fotografía, ni un espacio digital accesible donde productores agrícolas y emprendedores del distrito puedan exhibir sus productos y promociones vigentes.</p>
+    <p>En las comunidades del Distrito de Olá, provincia de Coclé, la difusión de información de interés público —como horarios y rutas de recolección de desechos sólidos, mantenimientos programados en la red de agua potable, estado del alumbrado y convocatorias a asambleas o comités vecinales— suele realizarse mediante canales informales o fragmentados, tales como avisos verbales, carteles impresos o publicaciones dispersas en redes sociales. Como consecuencia, una parte importante de la población no se entera oportunamente de cambios operativos o actividades comunitarias relevantes.</p>
+    <p>Por otro lado, los residentes carecen de una plataforma digital unificada que les permita registrar incidencias locales (luminarias dañadas, fugas de agua, acumulación de basura) de forma ordenada, indicando categoría, descripción detallada, fotografía de respaldo y ubicación aproximada mediante GPS, lo cual dificulta el seguimiento de los casos por parte de quienes administran la respuesta comunitaria.</p>
+    <p>De forma paralela, los pequeños productores agrícolas, emprendedores y artesanos del distrito no disponen de un catálogo digital comunitario que reúna sus productos, paquetes y promociones vigentes en un formato claro y accesible desde teléfonos celulares. Esta situación evidencia la necesidad de desarrollar una solución web integral que conecte información, participación ciudadana, educación ambiental y comercio local en un mismo entorno.</p>
 
     <!-- 4. JUSTIFICACIÓN -->
     <h2 class="seccion">4. Justificación</h2>
     <ul>
-      <li><strong>Relevancia social:</strong> Centraliza avisos, rutas de recolección, reuniones y reportes ciudadanos en un único portal de fácil lectura.</li>
-      <li><strong>Factibilidad técnica y económica:</strong> Funciona íntegramente en el navegador sin requerir infraestructura costosa de servidores ni licencias.</li>
-      <li><strong>Impulso económico local:</strong> Ofrece una vitrina con catálogo, carrito de compras simulado y módulo de promociones para emprendedores de Olá.</li>
-      <li><strong>Extensión universitaria:</strong> Vincula la formación de la FISC (UTP) con la comunidad mediante alfabetización digital y herramientas participativas.</li>
+      <li><strong>Relevancia social y comunitaria:</strong> Al concentrar en un solo portal las alertas comunitarias, noticias, eventos, calendario de recolección, reportes de incidencias y catálogo de productos locales del Distrito de Olá, se reduce la desinformación y se fortalece la participación vecinal.</li>
+      <li><strong>Impulso a la economía local:</strong> La incorporación de una tienda comunitaria con carrito de compras simulado y una sección de promociones vigentes con precios regulares y de oferta ofrece a los emprendedores locales una vitrina organizada para dar visibilidad a sus productos.</li>
+      <li><strong>Factibilidad técnica y sostenibilidad:</strong> El sistema está construido íntegramente con tecnologías estándar del navegador (HTML5, CSS3 y JavaScript puro) sin requerir servidores de pago, licencias ni bases de datos complejas, lo que permite su uso inmediato en computadoras y dispositivos móviles.</li>
+      <li><strong>Proyección de extensión universitaria:</strong> La iniciativa vincula los conocimientos de la Facultad de Ingeniería de Sistemas Computacionales (UTP) con necesidades reales del entorno, promoviendo la alfabetización digital básica y la educación ambiental mediante la guía de separación de residuos y el juego educativo de memoria.</li>
     </ul>
 
     <!-- 5. OBJETIVOS -->
     <h2 class="seccion">5. Objetivos</h2>
     <h3 class="subseccion">5.1. Objetivo general</h3>
-    <p>Investigar, diseñar y desarrollar una plataforma web interactiva utilizando HTML5, CSS3 y JavaScript, orientada a resolver necesidades de información comunitaria, participación ciudadana, educación ambiental y promoción de productos locales en el Distrito de Olá, como iniciativa de investigación aplicada y extensión universitaria.</p>
+    <p>Investigar, diseñar y desarrollar una plataforma web interactiva denominada <strong>Comunidad Inteligente</strong> utilizando HTML5, CSS3 y JavaScript, orientada a atender necesidades de información comunitaria, prestación de servicios, participación ciudadana y promoción de productos locales en el Distrito de Olá, provincia de Coclé, incorporando herramientas de navegación, administración dinámica de contenidos e interactividad como iniciativa de investigación aplicada y extensión universitaria.</p>
     <h3 class="subseccion">5.2. Objetivos específicos</h3>
     <ol>
-      <li>Diagnosticar las necesidades de información, reporte de servicios y comercio local mediante consulta comunitaria.</li>
-      <li>Planificar y diseñar la arquitectura, requerimientos funcionales/no funcionales, mapa de navegación e interfaz responsiva.</li>
-      <li>Implementar las pantallas públicas aplicando HTML5 semántico, CSS3 (Flexbox, CSS Grid, Box Model) y JavaScript modular.</li>
-      <li>Desarrollar módulos avanzados: carrito de compras, juego educativo, buscador, filtros, favoritos, mapa, preguntas frecuentes y chatbot.</li>
-      <li>Construir un panel administrativo protegido con CMS dinámico para noticias, promociones, eventos, anuncios, productos y reportes.</li>
-      <li>Validar la plataforma mediante pruebas funcionales y de usabilidad, y documentar la actividad de extensión universitaria.</li>
+      <li>Identificar y analizar las necesidades de información, reporte de incidencias y visibilidad comercial de los habitantes y productores del Distrito de Olá mediante investigación documental y encuestas diagnósticas.</li>
+      <li>Planificar la arquitectura de la plataforma definiendo propósito, alcance, requerimientos funcionales y no funcionales, mapa de navegación, diseño visual y organización modular de archivos.</li>
+      <li>Construir las páginas principales y secundarias aplicando HTML5 semántico y diseño responsivo con CSS3 (Flexbox, CSS Grid Layout, Box Model y animaciones).</li>
+      <li>Implementar módulos interactivos centrados en el usuario: carrusel automático en JavaScript, modal de bienvenida, tienda con carrito dinámico, formulario de contacto validado, reportes con GPS y juego educativo de memoria.</li>
+      <li>Desarrollar un acceso administrativo y un Sistema de Gestión de Contenidos (CMS) conectado con <code>localStorage</code> para gestionar noticias, promociones, eventos, anuncios y productos, además de consultar reportes, mensajes y propuestas.</li>
+      <li>Integrar un chatbot por palabras clave y funcionalidades complementarias (buscador, filtros, favoritos, mapa interactivo y preguntas frecuentes), validando el conjunto mediante pruebas funcionales, de usabilidad y una actividad de extensión universitaria.</li>
     </ol>
 
     <!-- 6. MARCO TEÓRICO -->
     <h2 class="seccion">6. Marco teórico</h2>
-    <p><strong>Portales ciudadanos locales:</strong> Los portales comunitarios fortalecen la transparencia y la participación vecinal al facilitar el acceso a servicios y reportes tempranos (Organización de los Estados Americanos [OEA], 2020).</p>
-    <p><strong>Estándares HTML5, CSS3 y JavaScript:</strong> HTML5 provee semántica y accesibilidad (W3C, 2021); CSS3 permite maquetación responsiva mediante Flexbox, CSS Grid Layout y Box Model (MDN Web Docs, 2024a); y JavaScript aporta interactividad mediante manipulación del DOM, eventos y APIs como Geolocation e IntersectionObserver (MDN Web Docs, 2024b).</p>
-    <p><strong>CMS y Web Storage:</strong> Un Sistema de Gestión de Contenidos posibilita actualizar información sin programar. La API <code>localStorage</code> almacena datos estructurados en JSON en el navegador del usuario (MDN Web Docs, 2024c). De acuerdo con Nielsen (2020), la usabilidad se mide en aprendizaje, eficiencia, memorabilidad, prevención de errores y satisfacción.</p>
+    <p><strong>Portales ciudadanos y gobierno abierto local:</strong> Las plataformas digitales comunitarias fortalecen la transparencia y la participación vecinal al centralizar avisos oficiales, facilitar la convocatoria a asambleas y ofrecer canales estructurados para reportar incidencias de infraestructura y servicios básicos (Organización de los Estados Americanos [OEA], 2020).</p>
+    <p><strong>Estándares HTML5 y CSS3:</strong> HTML5 aporta estructura semántica mediante etiquetas explícitas y atributos de accesibilidad que mejoran la comprensión del documento por navegadores y tecnologías de asistencia (W3C, 2021). CSS3 permite controlar el Modelo de Caja (<code>box-sizing: border-box</code>), la distribución flexible unidimensional con Flexbox, rejillas bidimensionales con CSS Grid Layout, variables globales y Media Queries para adaptar la interfaz entre móvil y escritorio (MDN Web Docs, 2024a).</p>
+    <p><strong>JavaScript, Web Storage y CMS:</strong> JavaScript habilita la interactividad del lado del cliente mediante manipulación del DOM, delegación de eventos, validaciones con expresiones regulares y APIs del navegador como <code>IntersectionObserver</code> y <code>Geolocation</code> (MDN Web Docs, 2024b). Un Sistema de Gestión de Contenidos (CMS) permite administrar publicaciones sin editar código fuente; en prototipos cliente-navegador, la API <code>localStorage</code> y <code>sessionStorage</code> almacenan registros en JSON para reflejar cambios inmediatamente en el sitio público (MDN Web Docs, 2024c).</p>
+    <p><strong>Usabilidad web:</strong> De acuerdo con Nielsen (2020), la usabilidad evalúa la facilidad de aprendizaje, eficiencia, memorabilidad, prevención de errores y satisfacción del usuario al interactuar con una interfaz.</p>
 
     <!-- 7. METODOLOGÍA -->
     <h2 class="seccion">7. Metodología</h2>
-    <p>El proyecto aplicó la metodología de <strong>Aprendizaje Basado en Proyectos (ABP)</strong> en seis fases:</p>
+    <p>El proyecto se desarrolló bajo la metodología de <strong>Aprendizaje Basado en Proyectos (ABP)</strong> con enfoque de investigación aplicada en seis fases progresivas:</p>
     <ol>
-      <li><strong>Fase 1 – Investigación y diagnóstico:</strong> Selección del Distrito de Olá, revisión documental, encuesta y diagnóstico de necesidades.</li>
-      <li><strong>Fase 2 – Planificación y diseño:</strong> Requerimientos, mapa de navegación, diseño visual, estructura del panel admin y carpetas.</li>
-      <li><strong>Fase 3 – Desarrollo web:</strong> Construcción de páginas principales y secundarias, diseño responsivo, formularios, tienda y juego.</li>
-      <li><strong>Fase 4 – Funcionalidades avanzadas y CMS:</strong> Login administrativo, CMS completo, chatbot por palabras clave, buscador, filtros, favoritos y mapa.</li>
-      <li><strong>Fase 5 – Pruebas y extensión universitaria:</strong> Validación técnica, pruebas de usabilidad con usuarios y jornada de socialización.</li>
-      <li><strong>Fase 6 – Documentación y sustentación:</strong> Elaboración del informe técnico y demostración de los 14 puntos funcionales.</li>
+      <li><strong>Fase 1 – Investigación y diagnóstico del entorno:</strong> Selección del Distrito de Olá, revisión documental, definición del público beneficiario y aplicación de una encuesta diagnóstica piloto.</li>
+      <li><strong>Fase 2 – Planificación y diseño de la plataforma:</strong> Definición de nombre, alcance, requerimientos funcionales y no funcionales, mapa de navegación, paleta visual, estructura del panel administrativo y organización de carpetas.</li>
+      <li><strong>Fase 3 – Desarrollo de la plataforma web:</strong> Codificación HTML5 semántica, maquetación CSS3 móvil y de escritorio (Flexbox y Grid) e implementación de navegación responsiva, slider automático, tienda con carrito, contacto y juego educativo.</li>
+      <li><strong>Fase 4 – Funcionalidades avanzadas y CMS:</strong> Implementación de login administrativo, CMS completo (noticias, promociones, eventos, anuncios y productos), chatbot por palabras clave, buscador, filtros, favoritos, mapa y preguntas frecuentes.</li>
+      <li><strong>Fase 5 – Pruebas, usabilidad y extensión universitaria:</strong> Ejecución de pruebas funcionales, verificación técnica de scripts e imágenes, evaluación de usabilidad con usuarios piloto y socialización comunitaria.</li>
+      <li><strong>Fase 6 – Documentación y sustentación:</strong> Consolidación del informe final con referencias APA (7.ª ed.), evidencias de desarrollo y guion de demostración de 14 puntos.</li>
     </ol>
 
     <!-- 8. RESULTADOS DEL DIAGNÓSTICO -->
     <h2 class="seccion">8. Resultados del diagnóstico</h2>
-    <p>A partir de la encuesta diagnóstica aplicada a una muestra piloto de 20 participantes vinculados al entorno comunitario, se identificaron las siguientes prioridades:</p>
+    <p>Con base en la consulta diagnóstica piloto aplicada a <strong>20 participantes</strong> vinculados al entorno comunitario (residentes, estudiantes y pequeños comerciantes), se identificaron las prioridades que guiaron el diseño:</p>
     <table>
       <thead>
-        <tr><th>Dimensión consultada</th><th>Hallazgo principal</th><th>Solución implementada</th></tr>
+        <tr><th>Dimensión evaluada</th><th>Hallazgo principal</th><th>Decisión de diseño adoptada</th></tr>
       </thead>
       <tbody>
-        <tr><td>Dispositivo de acceso</td><td>85 % celular · 15 % computadora</td><td>Diseño <em>mobile-first</em> con menú hamburguesa y adaptación de escritorio (<code>&gt;= 900px</code>).</td></tr>
-        <tr><td>Servicios y recolección</td><td>70 % recibe avisos de forma tardía</td><td>Alerta comunitaria, tarjeta de recolección, calendario mensual y guía de residuos.</td></tr>
-        <tr><td>Reportes comunitarios</td><td>75 % desconoce cómo reportar con ubicación</td><td>Formulario de reporte con GPS automático, foto y mapa interactivo por color.</td></tr>
-        <tr><td>Comercio local</td><td>65 % interesado en productos y ofertas del distrito</td><td>Tienda local con carrito dinámico y sección de promociones vigentes en Inicio/Novedades.</td></tr>
-        <tr><td>Orientación al usuario</td><td>90 % prefiere ayuda guiada simple</td><td>Chatbot flotante disponible en todo el sitio público y preguntas frecuentes desplegables.</td></tr>
+        <tr><td>Medio de acceso principal</td><td>85 % teléfono celular · 15 % computadora</td><td>Diseño <em>mobile-first</em> con menú hamburguesa y barra inferior fija, junto con adaptación a escritorio (<code>&gt;= 900px</code>).</td></tr>
+        <tr><td>Recolección y avisos de agua</td><td>70 % recibe avisos de forma tardía</td><td>Alerta comunitaria en Inicio, tarjeta de próxima recolección, calendario mensual y guía de residuos en modal.</td></tr>
+        <tr><td>Reportes de incidencias</td><td>75 % desconoce cómo reportar con ubicación</td><td>Formulario en <code>reporte.html</code> con categorías, foto, captura automática de GPS y visualización en <code>mapa.html</code>.</td></tr>
+        <tr><td>Noticias y reuniones</td><td>80 % desea consultar avisos filtrados por tema</td><td>Buscador, chips por tipo, categoría y favoritos en <code>novedades.html</code>; confirmación y propuestas en <code>reuniones.html</code>.</td></tr>
+        <tr><td>Comercio local</td><td>65 % interesado en productos y ofertas de la zona</td><td>Catálogo de productos locales de Olá con carrito dinámico en <code>tienda.html</code> y promociones vigentes en Inicio.</td></tr>
+        <tr><td>Orientación al usuario</td><td>90 % prefiere ayuda guiada dentro del sitio</td><td>Chatbot flotante disponible en todo el sitio público y preguntas frecuentes desplegables en <code>contacto.html</code>.</td></tr>
       </tbody>
     </table>
+    <p>El diagnóstico confirmó que el público beneficiario —residentes del distrito, emprendedores/productores y administradores comunitarios— requiere una interfaz ligera desde el celular y con actualización inmediata de contenidos.</p>
 
     <!-- 9. REQUERIMIENTOS -->
     <h2 class="seccion">9. Requerimientos de la plataforma</h2>
-    <p><strong>Funcionales:</strong> flujo de bienvenida/acceso; página principal con slider automático, modal de bienvenida, noticias y promociones; menú responsivo y footer multicolumna; catálogo con carrito y compra simulada; formulario de contacto validado; juego educativo de memoria; panel administrativo con acceso autenticado y CMS (noticias, promociones, eventos, anuncios, productos, reportes, mensajes y propuestas); chatbot por palabras clave; buscador, filtros, favoritos, mapa de incidencias y preguntas frecuentes.</p>
-    <p><strong>No funcionales:</strong> diseño responsivo, funcionamiento sin servidor externo mediante <code>localStorage</code>/<code>sessionStorage</code>, código modular documentado y accesibilidad básica (<code>aria-*</code>, foco visible y soporte de teclado).</p>
+    <h3 class="subseccion">9.1. Requerimientos funcionales</h3>
+    <ul>
+      <li><strong>Acceso y bienvenida:</strong> Pantalla inicial (<code>index.html</code>), selección de ingreso (<code>opcion.html</code>), inicio de sesión y registro simulado de cuenta (<code>login.html</code>).</li>
+      <li><strong>Página principal (<code>inicio.html</code>):</strong> Saludo, objetivos del portal, alerta comunitaria, próxima recolección, accesos rápidos, slider automático en JavaScript, noticias recientes, promociones vigentes y modal de bienvenida por sesión.</li>
+      <li><strong>Navegación y pie de página:</strong> Menú hamburguesa y barra inferior en móvil; menú horizontal en escritorio y footer de tres columnas (<code>js/interfaz.js</code>).</li>
+      <li><strong>Servicios, participación y reportes:</strong> Panel de servicios (<code>servicios.html</code>), calendario mensual y guía de residuos (<code>recoleccion.html</code>), novedades filtrables con buscador y favoritos (<code>novedades.html</code>), eventos y comités con asistencia y propuestas (<code>reuniones.html</code>), reportes con GPS y foto (<code>reporte.html</code>), mapa interactivo por color (<code>mapa.html</code>), perfil editable (<code>perfil.html</code>) y contacto validado con preguntas frecuentes (<code>contacto.html</code>).</li>
+      <li><strong>Tienda y educación:</strong> Catálogo de 6 productos locales con carrito dinámico y compra simulada (<code>tienda.html</code>), además de juego educativo de memoria de 8 parejas con instrucciones, cronómetro, movimientos, récord y reinicio (<code>juego.html</code>).</li>
+      <li><strong>Administración y asistencia:</strong> Login exclusivo (<code>admin/index.html</code>), panel de 5 pestañas con CMS completo (<code>admin/panel.html</code>) y chatbot por palabras clave en todas las vistas públicas (<code>js/chatbot.js</code>).</li>
+    </ul>
+    <h3 class="subseccion">9.2. Requerimientos no funcionales</h3>
+    <p>Diseño responsivo continuo sin superposición de elementos; operación sin servidor externo mediante <code>localStorage</code> y <code>sessionStorage</code>; control de versión inicial de datos (<code>ci_version_datos</code>); código modular comentado en español y accesibilidad básica con etiquetas semánticas, atributos <code>aria-*</code> y navegación por teclado.</p>
 
     <!-- 10. DISEÑO Y ARQUITECTURA -->
     <h2 class="seccion">10. Diseño y arquitectura</h2>
-    <p>La arquitectura sigue un modelo cliente modular en cuatro capas: <strong>Presentación</strong> (16 archivos HTML públicos y 2 en <code>admin/</code>), <strong>Estilos</strong> (5 hojas CSS: <code>base.css</code>, <code>componentes.css</code>, <code>paginas.css</code>, <code>escritorio.css</code>, <code>admin.css</code>), <strong>Datos y Persistencia</strong> (<code>config.js</code>, <code>datos.js</code>, <code>almacenamiento.js</code>) y <strong>Lógica por pantalla</strong> controlada desde <code>app.js</code> mediante el atributo <code>data-pagina</code>.</p>
-    <p>La paleta visual combina verde institucional (<code>#2e6234</code> y <code>#3d8c40</code>) con fondos crema cálidos (<code>#fdfbd6</code> y <code>#fffde9</code>), garantizando contraste y legibilidad tanto en móvil como en escritorio.</p>
+    <p>La solución implementa una <strong>arquitectura web modular por capas en el lado del cliente</strong> que facilita el mantenimiento y la escalabilidad:</p>
+    <ol>
+      <li><strong>Capa de presentación (HTML5):</strong> 16 páginas públicas en <code>mejora/</code> y 2 administrativas en <code>mejora/admin/</code>. Cada archivo declara en <code>&lt;body&gt;</code> los atributos <code>data-pagina</code>, <code>data-barra</code> y <code>data-chat</code> para controlar su comportamiento.</li>
+      <li><strong>Capa de estilos (CSS3):</strong> Cinco hojas separadas por responsabilidad: <code>base.css</code> (variables globales, Box Model, Flexbox/Grid), <code>componentes.css</code> (cabecera, menús, tarjetas, modal, avisos, slider y chatbot), <code>paginas.css</code> (estilos por pantalla), <code>escritorio.css</code> (reglas <code>@media (min-width: 900px)</code> con ancho de <code>1240px</code>) y <code>admin.css</code> (pestañas y tablas).</li>
+      <li><strong>Capa de datos y persistencia (JS):</strong> <code>config.js</code> (parámetros y utilidades de formato/escape), <code>datos.js</code> (datos iniciales del Distrito de Olá) y <code>almacenamiento.js</code> (lectura/escritura en <code>localStorage</code> y filtrado de publicaciones vigentes).</li>
+      <li><strong>Capa de lógica e interactividad (JS):</strong> Controlada por <code>app.js</code>, que inicializa los datos, construye la interfaz común mediante <code>interfaz.js</code> y ejecuta únicamente el módulo JS de la página abierta.</li>
+    </ol>
+    <p>La identidad gráfica combina verde oscuro (<code>#2e6234</code>), verde principal (<code>#3d8c40</code>), verde suave (<code>#cdeec4</code>) y fondos crema (<code>#fdfbd6</code> / <code>#fffde9</code>), integrando logotipo circular, fotografías reales e ilustraciones vectoriales SVG en <code>mejora/imagenes/</code>.</p>
 
     <!-- 11. TECNOLOGÍAS UTILIZADAS -->
     <h2 class="seccion">11. Tecnologías utilizadas</h2>
     <ul>
-      <li><strong>HTML5:</strong> Estructura semántica, formularios con atributos de validación y elementos nativos como <code>&lt;details&gt;</code> y <code>&lt;datalist&gt;</code>.</li>
-      <li><strong>CSS3:</strong> Variables CSS, Flexbox, CSS Grid Layout, Box Model (<code>box-sizing: border-box</code>), Media Queries y animaciones.</li>
-      <li><strong>JavaScript puro:</strong> Módulos bajo el espacio de nombres <code>window.CI</code>, delegación de eventos, <code>IntersectionObserver</code>, <code>Geolocation API</code>, <code>File/URL.createObjectURL</code> y <code>Web Storage API</code>.</li>
-      <li><strong>Recursos gráficos:</strong> Logotipo y fotografías generadas con IA + ilustraciones vectoriales SVG almacenadas en <code>imagenes/</code>.</li>
+      <li><strong>HTML5:</strong> Estructura semántica, formularios con tipos nativos (<code>email</code>, <code>tel</code>, <code>date</code>, <code>number</code>, <code>search</code>, <code>file</code>), listas <code>&lt;datalist&gt;</code> en el CMS, elementos <code>&lt;details&gt;</code>/<code>&lt;summary&gt;</code> para preguntas frecuentes y atributos ARIA.</li>
+      <li><strong>CSS3:</strong> Variables CSS en <code>:root</code>, Flexbox, CSS Grid Layout, Box Model (<code>box-sizing: border-box</code>), Media Queries, transiciones y soporte a <code>prefers-reduced-motion</code>.</li>
+      <li><strong>JavaScript puro:</strong> Patrón modular bajo <code>window.CI</code>, manipulación segura del DOM con escape de texto, delegación de eventos, validaciones centralizadas por expresiones regulares, <code>IntersectionObserver</code>, <code>Geolocation API</code>, <code>File/URL.createObjectURL</code> y <code>Web Storage API</code>.</li>
+      <li><strong>Recursos gráficos:</strong> Logotipo circular (<code>logo.jpg</code>), fotografías comunitarias (<code>parque-verde.jpg</code>, <code>feria-productores.jpg</code>) e ilustraciones SVG optimizadas para carga rápida.</li>
     </ul>
 
     <!-- 12. DESARROLLO DE FUNCIONALIDADES -->
     <h2 class="seccion">12. Desarrollo de funcionalidades</h2>
     <ul>
-      <li><strong>Navegación responsiva:</strong> Menú hamburguesa y barra inferior en móvil; barra superior horizontal en escritorio sin solapamiento.</li>
-      <li><strong>Carrusel y noticias dinámicas:</strong> Slider automático cada 4.5 segundos con pausa al pasar el cursor, controles y soporte táctil.</li>
-      <li><strong>Tienda y carrito:</strong> Catálogo de 6 productos locales de Olá con suma/resta de unidades, eliminación, cálculo de subtotal/total y confirmación simulada.</li>
-      <li><strong>Juego educativo:</strong> Memorama comunitario de 16 cartas (8 parejas), instrucciones, cronómetro, conteo de movimientos, récord en <code>localStorage</code> y botón de reinicio.</li>
-      <li><strong>Contacto, reportes, mapa y perfil:</strong> Validación en línea de formularios, captura de GPS y foto, mapa filtrable y edición local de perfil y guía de residuos.</li>
-      <li><strong>Chatbot interactivo:</strong> Asistente flotante en burbujas con normalización de texto, chips rápidos y enlaces directos a cada módulo.</li>
-      <li><strong>Funcionalidades adicionales:</strong> Buscador en tiempo real, filtros combinados, favoritos persistentes, mapa de incidencias y preguntas frecuentes.</li>
+      <li><strong>Página principal, navegación y modal de bienvenida:</strong> Presenta saludo, objetivos, alerta, recolección, accesos rápidos y modal de bienvenida una vez por sesión. El menú hamburguesa y la barra inferior operan en móvil, mientras en escritorio se despliega una barra superior horizontal y un pie de tres columnas.</li>
+      <li><strong>Slider automático (<code>js/slider.js</code>):</strong> Muestra publicaciones destacadas con su imagen real y resumen, avanza cada 4.5 segundos, pausa al situar el cursor y admite flechas, puntos indicadores y gestos táctiles.</li>
+      <li><strong>Tienda y carrito de compras (<code>js/tienda.js</code>):</strong> Presenta 6 productos locales del Distrito de Olá, permite agregar al carrito, ajustar cantidades (<code>+</code>/<code>−</code>), eliminar artículos, calcular subtotal/total automáticamente y confirmar una compra simulada en ventana modal.</li>
+      <li><strong>Contacto y reportes (<code>js/contacto.js</code>, <code>js/reporte.js</code>):</strong> Validan campos obligatorios y formatos de correo/teléfono con mensajes de error en línea, capturan coordenadas GPS, muestran vista previa de fotografía y registran la información en <code>localStorage</code>.</li>
+      <li><strong>Juego educativo (<code>js/juego.js</code>):</strong> Memorama de 16 cartas (8 parejas comunitarias) con mezcla Fisher-Yates, instrucciones, cronómetro, conteo de movimientos, mensajes de retroalimentación, mejor récord guardado y reinicio.</li>
+      <li><strong>Chatbot interactivo (<code>js/chatbot.js</code>):</strong> Botón flotante <code>💬</code> presente en todas las páginas públicas; normaliza tildes y mayúsculas, identifica palabras clave, responde en formato de burbujas, incluye chips rápidos y ofrece enlaces directos a cada sección.</li>
+      <li><strong>Funcionalidades adicionales (superando el mínimo de 2):</strong> Buscador en tiempo real, filtros combinados por tipo y categoría, guardado de favoritos (<code>★</code>), mapa interactivo por color y preguntas frecuentes desplegables.</li>
     </ul>
 
     <!-- 13. DESCRIPCIÓN DEL CMS Y PANEL ADMINISTRATIVO -->
     <h2 class="seccion">13. Descripción del CMS y panel administrativo</h2>
-    <p>Protegido mediante inicio de sesión en <code>admin/index.html</code> (<code>admin</code> / <code>admin123</code> con validación en <code>sessionStorage</code>), el panel (<code>admin/panel.html</code>) ofrece cinco pestañas:</p>
+    <p>Protegido mediante inicio de sesión en <code>admin/index.html</code> (<code>admin</code> / <code>admin123</code> con sesión en <code>sessionStorage</code>), el panel administrativo (<code>admin/panel.html</code>) ofrece cinco pestañas de gestión:</p>
     <ol>
-      <li><strong>Resumen:</strong> 6 contadores en tiempo real (publicaciones activas, borradores, productos, reportes, mensajes y propuestas).</li>
-      <li><strong>Productos:</strong> Alta, edición y eliminación de productos y paquetes del catálogo.</li>
-      <li><strong>Publicaciones (CMS):</strong> Gestión de <em>Noticias</em>, <em>Anuncios</em>, <em>Promociones</em> (precio regular, promocional, producto asociado y vigencia) y <em>Eventos</em> (lugar y fecha/hora), con estados <em>Publicado</em>, <em>Borrador</em> e <em>Inactivo</em>. Todo cambio publicado se actualiza al instante en Inicio, Novedades y Reuniones.</li>
-      <li><strong>Reportes:</strong> Seguimiento de incidencias ciudadanas y cambio de estado (<em>Recibido</em>, <em>En proceso</em>, <em>Resuelto</em>).</li>
-      <li><strong>Mensajes y propuestas:</strong> Lectura de mensajes enviados desde Contacto y propuestas de reuniones vecinales.</li>
+      <li><strong>Resumen:</strong> Seis contadores en tiempo real (publicaciones activas, borradores, productos, reportes recibidos, mensajes de contacto y propuestas de reunión).</li>
+      <li><strong>Productos:</strong> Formulario y tabla para registrar, editar y eliminar productos y paquetes del catálogo de la tienda con ruta o URL de imagen.</li>
+      <li><strong>Publicaciones (CMS):</strong> Permite crear, editar, publicar, despublicar, guardar como borrador o eliminar <em>Noticias</em>, <em>Anuncios</em>, <em>Promociones</em> y <em>Eventos</em>. El formulario adapta sus campos según el tipo elegido: en <em>Promoción</em> solicita precio regular, precio promocional (validando que no supere al regular), producto asociado y vigencia; en <em>Evento</em> solicita lugar, fecha/hora y vigencia. Todo cambio publicado se refleja al instante en Inicio, Novedades (ocultando promociones vencidas) y Reuniones (mostrando evento principal y eventos adicionales).</li>
+      <li><strong>Reportes:</strong> Lista las incidencias ciudadanas y permite actualizar su estado (<em>Recibido</em>, <em>En proceso</em>, <em>Resuelto</em>).</li>
+      <li><strong>Mensajes y propuestas:</strong> Permite al administrador leer los mensajes recibidos desde Contacto y las propuestas de reunión enviadas por los vecinos.</li>
     </ol>
 
     <!-- 14. RESULTADOS DE LAS PRUEBAS -->
     <h2 class="seccion">14. Resultados de las pruebas</h2>
-    <p>Se ejecutaron 11 casos de prueba funcionales (<code>PF-01</code> a <code>PF-11</code>), validación sintáctica automática de JavaScript (<code>node --check</code> sin errores) y verificación de integridad de las 12 imágenes del proyecto (0 enlaces faltantes).</p>
-    <p>En la prueba piloto de usabilidad con 5 usuarios sobre 5 tareas clave (ubicar recolección, filtrar/guardar favoritos, comprar en tienda, usar chatbot y jugar), la tasa de éxito fue del <strong>100 %</strong> con tiempos entre 18 s y 42 s. Las mejoras detectadas —ajuste de la cabecera en escritorio, renderizado de precios promocionales y listado de eventos adicionales en Reuniones— fueron implementadas y verificadas.</p>
+    <p>Se ejecutaron 11 casos de prueba funcionales (<code>PF-01</code> a <code>PF-11</code>) verificando validaciones de formularios, persistencia en <code>localStorage</code>, flujo CRUD del CMS hacia las vistas públicas, carrito, juego, chatbot y responsividad móvil/escritorio. Asimismo, se realizó validación sintáctica automatizada con <code>node --check</code> sobre los 21 módulos JavaScript (0 errores) y comprobación de integridad de las 12 imágenes en <code>mejora/imagenes/</code> (0 enlaces rotos).</p>
+    <p>En la prueba piloto de usabilidad con 5 usuarios evaluando 5 tareas clave (ubicar recolección, filtrar y guardar favoritos, comprar en el carrito simulado, usar el chatbot para reportar y jugar el memorama), la tasa de éxito fue del <strong>100 %</strong> con tiempos promedio entre 18 s y 42 s y calificaciones de facilidad entre 4.6 y 4.9 sobre 5. Las mejoras identificadas —ajuste de la cabecera de escritorio en anchos medios, visualización de precios promocionales y exposición de eventos adicionales en Reuniones— fueron implementadas y verificadas.</p>
 
     <!-- 15. CONCLUSIONES -->
     <h2 class="seccion">15. Conclusiones</h2>
     <ol>
-      <li>Es posible construir una plataforma comunitaria completa, responsiva y mantenible usando exclusivamente HTML5, CSS3 y JavaScript puro.</li>
-      <li>El módulo CMS integrado con <code>localStorage</code> faculta al administrador para gestionar noticias, promociones, eventos y productos sin editar código.</li>
-      <li>Las pruebas de usabilidad y validación permitieron pulir la experiencia móvil y de escritorio previo a la entrega semestral.</li>
-      <li>La orientación al Distrito de Olá demuestra el impacto positivo de la extensión universitaria aplicada a problemas reales de la comunidad.</li>
+      <li>El desarrollo de <strong>Comunidad Inteligente</strong> confirma que es posible construir una plataforma comunitaria completa, atractiva, responsiva y mantenible utilizando exclusivamente HTML5, CSS3 y JavaScript puro sin infraestructura de servidor costosa.</li>
+      <li>El módulo CMS conectado mediante <code>localStorage</code> otorga autonomía al administrador para publicar, editar y retirar noticias, promociones con descuento, eventos y productos sin modificar el código fuente.</li>
+      <li>Las pruebas funcionales y de usabilidad fueron determinantes para detectar y corregir detalles visuales y de integración de datos antes de la entrega final.</li>
+      <li>La orientación del proyecto hacia el Distrito de Olá, combinada con la actividad de extensión universitaria, demuestra cómo la ingeniería de software aporta soluciones prácticas a necesidades cotidianas de información, participación y economía local.</li>
     </ol>
 
     <!-- 16. RECOMENDACIONES -->
     <h2 class="seccion">16. Recomendaciones</h2>
     <ol>
-      <li>Conectar en una versión futura un servidor y base de datos en la nube para compartir datos en tiempo real entre distintos dispositivos.</li>
-      <li>Integrar mapas reales con Leaflet u OpenStreetMap para graficar las coordenadas GPS capturadas en los reportes.</li>
-      <li>Capacitar continuamente a representantes de la comunidad en la carga de noticias y ofertas desde el panel CMS.</li>
+      <li>Conectar en una versión futura la plataforma con un servicio backend y base de datos en la nube (por ejemplo, Node.js con PostgreSQL o Firebase) para sincronizar reportes, pedidos y publicaciones entre múltiples dispositivos en línea.</li>
+      <li>Integrar mapas geográficos reales mediante Leaflet u OpenStreetMap para posicionar automáticamente en el mapa cada reporte enviado con coordenadas GPS.</li>
+      <li>Capacitar periódicamente a representantes comunitarios y emprendedores locales en el uso del CMS para mantener actualizados horarios, eventos y promociones.</li>
+      <li>Ampliar la sección educativa con nuevos cuestionarios y minijuegos sobre reciclaje, ahorro de agua e historia local del Distrito de Olá.</li>
     </ol>
 
     <!-- 17. REFERENCIAS APA 7 -->
@@ -357,7 +378,7 @@
     </div>
     <div class="caja-evidencia">
       <h4>2. Capturas del panel administrativo</h4>
-      <p>Incluir <code>admin/index.html</code> (login) y las pestañas de <code>admin/panel.html</code> (Resumen, Productos, Publicaciones, Reportes, Mensajes y propuestas).</p>
+      <p>Incluir <code>admin/index.html</code> (login) y las cinco pestañas de <code>admin/panel.html</code> (Resumen, Productos, Publicaciones, Reportes, Mensajes y propuestas).</p>
     </div>
     <div class="caja-evidencia">
       <h4>3. Evidencias de publicación de noticias</h4>
@@ -365,11 +386,11 @@
     </div>
     <div class="caja-evidencia">
       <h4>4. Evidencias de creación y edición de promociones</h4>
-      <p>Mostrar el formulario CMS con tipo <em>Promoción</em> (precio regular, promocional y vigencia) y su tarjeta visible en el sitio.</p>
+      <p>Mostrar el formulario CMS con tipo <em>Promoción</em> (precio regular, promocional, producto asociado y vigencia) y su tarjeta visible en el sitio.</p>
     </div>
     <div class="caja-evidencia">
       <h4>5. Evidencias del funcionamiento de funcionalidades</h4>
-      <p>Mostrar el chatbot en burbujas, el buscador/filtros/favoritos, el carrito de compras con confirmación simulada y el envío de reporte con GPS.</p>
+      <p>Mostrar el chatbot en burbujas, el buscador/filtros/favoritos, el carrito de compras con confirmación simulada, el mapa de incidencias y el envío de reporte con GPS.</p>
     </div>
   </div>
 </body>

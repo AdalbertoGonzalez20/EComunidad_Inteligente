@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Naranjas y citricos frescos de Ola">
+  <rect width="600" height="360" fill="#fffde9"/>
+  <rect x="0" y="275" width="600" height="85" fill="#d7c29e"/>
+  <ellipse cx="300" cy="285" rx="165" ry="20" fill="#c2ab84"/>
+  <circle cx="245" cy="195" r="56" fill="#e87e1e"/>
+  <circle cx="228" cy="178" r="14" fill="#f7a844" opacity="0.65"/>
+  <circle cx="348" cy="198" r="54" fill="#f08f24"/>
+  <circle cx="332" cy="180" r="14" fill="#fab657" opacity="0.65"/>
+  <circle cx="295" cy="138" r="52" fill="#e07016"/>
+  <circle cx="278" cy="122" r="13" fill="#f59c3d" opacity="0.65"/>
+  <path d="M295 86 C315 66 346 72 342 92 C328 102 305 98 295 86 Z" fill="#3d8c40"/>
+  <path d="M295 86 C278 66 250 74 256 92 C270 100 286 96 295 86 Z" fill="#2e6234"/>
+  <circle cx="170" cy="242" r="34" fill="#63a832"/>
+  <circle cx="160" cy="232" r="9" fill="#8fd158" opacity="0.65"/>
+  <circle cx="425" cy="242" r="34" fill="#70b53b"/>
+  <circle cx="415" cy="232" r="9" fill="#9bd966" opacity="0.65"/>
+</svg>

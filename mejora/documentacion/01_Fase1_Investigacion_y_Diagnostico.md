@@ -59,7 +59,7 @@ Para identificar las necesidades reales de información y servicios, se diseñó
 1. ¿Por qué medio se entera actualmente de los horarios de recolección de basura o cortes de agua en su sector?
 2. ¿Ha tenido dificultad para reportar una luminaria dañada o fuga de agua ante la comunidad/junta?
 3. ¿Considera útil contar con una página web accesible desde su celular para consultar noticias, reuniones y servicios?
-4. ¿Compraría o reservaría paquetes de productos locales (café, miel, hortalizas, kits de reciclaje) desde un catálogo digital comunitario?
+4. ¿Compraría o reservaría paquetes de productos locales (café, cítricos, hortalizas, kits de reciclaje) desde un catálogo digital comunitario?
 5. ¿Qué funciones considera más importantes en la plataforma?
 6. ¿Qué dispositivo utiliza con mayor frecuencia para navegar en internet?
 
@@ -86,5 +86,5 @@ Para identificar las necesidades reales de información y servicios, se diseñó
 
 ### 7.2. Público beneficiario
 * **Beneficiarios directos:** Residentes del Distrito de Olá (jóvenes, adultos y familias con acceso a teléfono o computadora) que requieren información de servicios y canales de reporte.
-* **Productores y emprendedores locales:** Agricultores, apicultores y artesanos del distrito que promocionan sus productos y ofertas en la tienda y sección de promociones.
+* **Productores y emprendedores locales:** Agricultores, emprendedores y artesanos del distrito que promocionan sus productos y ofertas en la tienda y sección de promociones.
 * **Líderes comunitarios y administradores del portal:** Encargados de actualizar noticias, eventos, promociones, productos y dar seguimiento a los reportes ciudadanos desde el panel administrativo.

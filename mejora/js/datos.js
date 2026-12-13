@@ -88,7 +88,7 @@ CI.datos = {
       titulo: "Feria de Productores y Artesanos de Olá",
       tipo: "noticia",
       categoria: "Emprendimiento",
-      descripcion: "Productores locales de café, miel, hortalizas y artesanías coclesanas estarán este fin de semana en la plaza del distrito.",
+      descripcion: "Productores locales de café, cítricos, hortalizas y artesanías coclesanas estarán este fin de semana en la plaza del distrito.",
       imagen: "imagenes/feria-productores.jpg",
       fechaPublicacion: "2026-12-10",
       fechaVigencia: "",
@@ -127,7 +127,7 @@ CI.datos = {
       titulo: "Descuento en Canasta Agrícola de Olá",
       tipo: "promocion",
       categoria: "Emprendimiento",
-      descripcion: "Llévate la canasta con vegetales frescos, café molido y miel artesanal de productores locales con precio especial.",
+      descripcion: "Llévate la canasta con vegetales frescos, café molido y naranjas dulces de productores locales con precio especial.",
       imagen: "imagenes/canasta-agricola.svg",
       fechaPublicacion: "2026-12-11",
       fechaVigencia: "2026-12-31",
@@ -191,7 +191,7 @@ CI.datos = {
     {
       id: "prod-1",
       nombre: "Canasta de Productores de Olá",
-      descripcion: "Incluye café artesanal de altura, miel pura de abeja, plátanos y hortalizas frescas cosechadas en el distrito.",
+      descripcion: "Incluye café artesanal de altura, naranjas frescas, plátanos y hortalizas cosechadas en el distrito.",
       precio: 18.00,
       imagen: "imagenes/canasta-agricola.svg"
     },
@@ -218,10 +218,10 @@ CI.datos = {
     },
     {
       id: "prod-5",
-      nombre: "Miel Pura de Abeja de Coclé (750 ml)",
-      descripcion: "Miel multifloral 100% natural cosechada en apiarios comunitarios del distrito, sin conservantes.",
-      precio: 9.00,
-      imagen: "imagenes/miel-cocle.svg"
+      nombre: "Malla de Naranjas y Cítricos de Olá (3 kg)",
+      descripcion: "Naranjas dulces y limones recién cosechados en fincas familiares del distrito, sin ceras ni químicos.",
+      precio: 6.00,
+      imagen: "imagenes/citricos-ola.svg"
     },
     {
       id: "prod-6",
