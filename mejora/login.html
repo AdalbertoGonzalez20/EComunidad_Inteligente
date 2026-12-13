@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inicia sesión en Comunidad Inteligente.">
+  <title>Iniciar sesión · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="login" data-barra="no" data-chat="no">
+  <div class="movil" id="movil">
+    <main class="contenido login" id="contenido">
+      <header class="login-cabecera reveal">
+        <a class="boton-volver" href="opcion.html" aria-label="Volver">←</a>
+        <img src="imagenes/logo.jpg" alt="Logo Comunidad Inteligente" class="logo-login">
+        <h1>Comunidad Inteligente</h1>
+        <p class="texto-suave">Accede a tu portal vecinal del Distrito de Olá y mantente conectado.</p>
+      </header>
+
+      <!-- Formulario de entrada que valida correo y clave sin recargar la pagina -->
+      <form class="formulario" id="form-login" novalidate>
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" placeholder="ejemplo@comunidad.com" autocomplete="username">
+          <span class="error-campo" data-para="correo"></span>
+        </div>
+
+        <div class="campo">
+          <div class="fila-entre">
+            <label for="clave">Contraseña</label>
+            <a href="#" data-aviso="La recuperación de contraseña queda simulada en esta versión.">¿Olvidaste tu contraseña?</a>
+          </div>
+          <!-- Ojito para mostrar o tapar la clave mientras se escribe -->
+          <div class="campo-con-boton">
+            <input id="clave" name="clave" type="password" placeholder="••••••••" autocomplete="current-password">
+            <button class="btn-icono" id="btn-ver-clave" type="button" aria-label="Mostrar contraseña">👁</button>
+          </div>
+          <span class="error-campo" data-para="clave"></span>
+        </div>
+
+        <p class="mensaje-formulario" id="mensaje-login" role="alert" hidden></p>
+        <button class="boton boton-primario boton-bloque" type="submit">Iniciar Sesión →</button>
+      </form>
+
+      <div class="separador"><span>o continúa con</span></div>
+
+      <div class="opcion-sociales">
+        <button class="boton boton-social" type="button" data-aviso="El inicio de sesión con Google es demostrativo; usa tu correo arriba.">Google</button>
+        <button class="boton boton-social" type="button" data-aviso="El inicio de sesión con Facebook es demostrativo; usa tu correo arriba.">Facebook</button>
+      </div>
+
+      <footer class="login-pie">
+        ¿No tienes una cuenta? <a href="#" data-aviso="En esta demo puedes ingresar con cualquier correo válido y clave de 6 caracteres.">Crear cuenta nueva</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/login.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

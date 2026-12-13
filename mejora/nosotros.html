@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce el proyecto Comunidad Inteligente del Distrito de Olá, su misión, visión, objetivos y equipo.">
+  <title>Sobre nosotros · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="nosotros" data-barra="si" data-chat="si">
+  <!-- Pagina institucional: utiliza CSS Grid (.rejilla-2) y tarjetas informativas con imagenes reales -->
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <header class="titulo-pagina reveal">
+        <h1>Sobre nosotros</h1>
+        <p class="texto-suave">Conectamos vecinos, emprendedores y servicios comunitarios del Distrito de Olá para construir juntos una comunidad más eficiente, transparente y participativa.</p>
+      </header>
+
+      <section class="tarjeta bloque-texto reveal">
+        <img src="imagenes/parque-verde.jpg" alt="Parque comunitario del Distrito de Olá" class="imagen-banner">
+        <h2 class="titulo-seccion">Descripción del proyecto</h2>
+        <p>Comunidad Inteligente es una plataforma web interactiva desarrollada en la asignatura Desarrollo de Software V (UTP - FISC) como iniciativa de investigación y extensión universitaria para el Distrito de Olá, provincia de Coclé. Centraliza avisos locales, horarios de recolección, reportes con GPS, calendario de reuniones, comercio de productores locales y aprendizaje comunitario.</p>
+      </section>
+
+      <section class="rejilla-2 reveal" aria-label="Misión y visión">
+        <article class="tarjeta">
+          <h2 class="titulo-tarjeta">Misión</h2>
+          <p>Brindar a los habitantes del Distrito de Olá una plataforma digital accesible, clara y participativa que mejore la comunicación comunitaria, agilice el reporte de incidencias y fortalezca la economía de los productores locales.</p>
+        </article>
+        <article class="tarjeta">
+          <h2 class="titulo-tarjeta">Visión</h2>
+          <p>Consolidarse como una solución tecnológica modelo de extensión universitaria para la gestión ciudadana y el desarrollo comunitario sostenible en los distritos de la provincia de Coclé.</p>
+        </article>
+      </section>
+
+      <section class="tarjeta bloque-texto reveal">
+        <h2 class="titulo-seccion">Objetivos</h2>
+        <ul class="lista-marcada">
+          <li>Informar oportunamente sobre noticias, alertas comunitarias, recolección de residuos y eventos del distrito.</li>
+          <li>Facilitar la participación ciudadana mediante reportes georreferenciados, confirmación a reuniones y formulario de contacto.</li>
+          <li>Impulsar la visibilidad de productos, servicios y promociones de emprendedores locales mediante un catálogo con carrito de compras y gestión dinámica desde un CMS.</li>
+        </ul>
+      </section>
+
+      <section class="reveal">
+        <h2 class="titulo-seccion">Integrantes del equipo</h2>
+        <div class="tarjeta bloque-texto" style="margin-bottom: 12px;">
+          <img src="imagenes/equipo-proyecto.svg" alt="Equipo de desarrollo trabajando en el proyecto universitario" class="imagen-banner">
+        </div>
+        <div class="rejilla-2">
+          <article class="tarjeta equipo-tarjeta">
+            <div class="avatar" aria-hidden="true">E1</div>
+            <h3>[Nombre completo integrante 1]</h3>
+            <p class="texto-suave">Desarrollo Frontend, Arquitectura Web y CMS</p>
+          </article>
+          <article class="tarjeta equipo-tarjeta">
+            <div class="avatar" aria-hidden="true">E2</div>
+            <h3>[Nombre completo integrante 2]</h3>
+            <p class="texto-suave">Investigación de Campo, Diseño UI y Pruebas</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="tarjeta bloque-texto reveal">
+        <h2 class="titulo-seccion">Beneficios de la plataforma</h2>
+        <ul class="lista-marcada">
+          <li>Accede a noticias, anuncios y promociones locales en un solo lugar.</li>
+          <li>Consulta el horario y calendario de recolección de basura en tu sector.</li>
+          <li>Confirma tu asistencia a reuniones comunitarias y propón temas de interés.</li>
+          <li>Reporta incidencias comunitarias con tu ubicación GPS y fotografía.</li>
+          <li>Apoya a productores de Olá comprando paquetes locales desde la tienda digital.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

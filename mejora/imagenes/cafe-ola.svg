@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Café molido artesanal de Olá">
+  <rect width="600" height="360" fill="#fdfbd6"/>
+  <rect x="0" y="275" width="600" height="85" fill="#d7c29e"/>
+  <path d="M220 95 L380 95 L395 285 L205 285 Z" fill="#5c3d28"/>
+  <path d="M220 95 L380 95 L370 72 L230 72 Z" fill="#462d1c"/>
+  <rect x="235" y="135" width="130" height="95" rx="10" fill="#fffde9"/>
+  <circle cx="300" cy="182" r="24" fill="#2e6234"/>
+  <ellipse cx="294" cy="182" rx="7" ry="12" fill="#fdfbd6" transform="rotate(-15 294 182)"/>
+  <ellipse cx="308" cy="182" rx="7" ry="12" fill="#fdfbd6" transform="rotate(15 308 182)"/>
+  <ellipse cx="165" cy="272" rx="14" ry="9" fill="#462d1c" transform="rotate(-25 165 272)"/>
+  <ellipse cx="435" cy="274" rx="14" ry="9" fill="#462d1c" transform="rotate(20 435 274)"/>
+</svg>

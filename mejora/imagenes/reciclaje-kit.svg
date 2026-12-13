@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Kit de reciclaje doméstico">
+  <rect width="600" height="360" fill="#e8f7de"/>
+  <rect x="0" y="275" width="600" height="85" fill="#d7c29e"/>
+  <g transform="translate(110,105)">
+    <rect x="0" y="24" width="105" height="150" rx="14" fill="#3d8c40"/>
+    <rect x="-6" y="10" width="117" height="22" rx="8" fill="#2e6234"/>
+    <circle cx="52" cy="100" r="24" fill="#cdeec4"/>
+    <path d="M44 102 L52 88 L60 102 Z" fill="#2e6234"/>
+  </g>
+  <g transform="translate(248,105)">
+    <rect x="0" y="24" width="105" height="150" rx="14" fill="#4682b4"/>
+    <rect x="-6" y="10" width="117" height="22" rx="8" fill="#2f5d84"/>
+    <circle cx="52" cy="100" r="24" fill="#dceefa"/>
+    <rect x="42" y="88" width="20" height="24" rx="4" fill="#2f5d84"/>
+  </g>
+  <g transform="translate(386,105)">
+    <rect x="0" y="24" width="105" height="150" rx="14" fill="#e0852b"/>
+    <rect x="-6" y="10" width="117" height="22" rx="8" fill="#b46317"/>
+    <circle cx="52" cy="100" r="24" fill="#fde8cf"/>
+    <path d="M52 86 C64 94 64 112 52 114 C40 112 40 94 52 86 Z" fill="#b46317"/>
+  </g>
+</svg>

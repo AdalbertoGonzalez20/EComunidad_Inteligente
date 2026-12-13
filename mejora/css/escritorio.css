@@ -1,0 +1,139 @@
+/* escritorio.css
+ * Yo escribo aqui el diseño para computadora. Todas estas reglas se activan
+ * solo cuando la pantalla tiene al menos 900px de ancho. En un celular (o al
+ * reducir la ventana) se usa el diseño de los demas archivos, asi la pagina
+ * sigue funcionando en formato celular. */
+
+@media (min-width: 900px) {
+  :root {
+    /* Yo guardo el ancho maximo del sitio en escritorio para cambiarlo en un solo lugar. */
+    --ancho-escritorio: 1240px;
+    --altura-encabezado-escritorio: 64px;
+  }
+
+  body {
+    background: #e4e3bd;
+  }
+
+  /* Yo centro el sitio y le quito la forma de columna de celular. */
+  .movil {
+    max-width: var(--ancho-escritorio);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.12);
+  }
+
+  /* Yo hago la cabecera mas ancha y evito que la marca o los botones se encimen con el menu. */
+  .encabezado {
+    height: auto;
+    min-height: var(--altura-encabezado-escritorio);
+    padding: 8px 20px;
+    gap: 14px;
+  }
+
+  .encabezado .marca {
+    flex-shrink: 0;
+    font-size: 1.08rem;
+    white-space: nowrap;
+  }
+
+  .encabezado .btn-icono {
+    flex-shrink: 0;
+  }
+
+  .menu-escritorio {
+    display: flex;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px 2px;
+    min-width: 0;
+  }
+
+  .menu-escritorio a {
+    padding: 6px 9px;
+    border-radius: 999px;
+    color: var(--texto);
+    font-size: 0.87rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .menu-escritorio a:hover,
+  .menu-escritorio a:focus-visible {
+    background: var(--verde-muy-suave);
+    color: var(--verde-oscuro);
+  }
+
+  .menu-escritorio a.activo {
+    background: var(--verde-suave);
+    color: var(--verde-oscuro);
+  }
+
+  /* Yo quito la barra inferior, porque en computadora el menu ya esta arriba. */
+  .barra-inferior {
+    display: none;
+  }
+
+  /* Yo dejo mas espacio alrededor del contenido y reduzco el hueco que dejaba la barra. */
+  .contenido {
+    padding: 24px 32px 48px;
+    gap: 24px;
+  }
+
+  /* Yo acomodo las tarjetas en varias columnas segun el ancho disponible. */
+  .rejilla-2 {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+
+  .accesos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* Yo pongo dos columnas lado a lado en las pantallas que lo necesitan. */
+  .columnas-dobles {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .mapa-grande {
+    height: 460px;
+  }
+
+  /* Yo ajusto el chat y su boton, que antes dejaban espacio para la barra inferior. */
+  .chat-fab {
+    bottom: 24px;
+  }
+
+  .chat {
+    bottom: 96px;
+  }
+
+  .modal-caja {
+    max-width: 480px;
+  }
+
+  /* Yo limito el ancho de las pantallas de una sola tarjeta, como el ingreso o la bienvenida. */
+  body[data-pagina="bienvenida"] .movil,
+  body[data-pagina="opcion"] .movil,
+  body[data-pagina="login"] .movil,
+  body[data-pagina="adminAcceso"] .movil {
+    max-width: 520px;
+  }
+
+  body[data-pagina="reporte"] .movil,
+  body[data-pagina="contacto"] .movil,
+  body[data-pagina="perfil"] .movil,
+  body[data-pagina="juego"] .movil {
+    max-width: 920px;
+  }
+
+  /* Yo centro el tablero del juego para que no se estire demasiado. */
+  body[data-pagina="juego"] .tablero {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}

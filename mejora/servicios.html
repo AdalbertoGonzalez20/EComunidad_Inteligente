@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel de servicios municipales y comunitarios del Distrito de Olá.">
+  <title>Servicios · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="servicios" data-barra="si" data-chat="si">
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <header class="titulo-pagina reveal">
+        <h1>Panel de Servicios</h1>
+        <p class="texto-suave">Accede a los servicios comunitarios del Distrito de Olá. Consulta rutas de recolección, avisos públicos, reportes y comercio local.</p>
+      </header>
+
+      <a class="tarjeta servicio reveal" href="recoleccion.html">
+        <div class="fila-entre"><span class="icono-grande" aria-hidden="true">🗑️</span><span class="etiqueta etiqueta-verde">Ruta activa</span></div>
+        <h2>Recolección de basura</h2>
+        <p class="texto-suave">Consulta el horario de las rutas y el estado del servicio en tiempo real en tu sector.</p>
+        <span class="etiqueta etiqueta-amarilla">Sector Centro · Olá</span>
+      </a>
+
+      <div class="rejilla-2">
+        <article class="tarjeta servicio reveal">
+          <span class="icono-grande" aria-hidden="true">💧</span>
+          <h2>Avisos de agua</h2>
+          <p class="texto-suave">Reportes de mantenimiento preventivo y alertas de suministro de agua potable en tu comunidad.</p>
+          <span class="etiqueta etiqueta-rojo">⚠ Mantenimiento · Mañana 08:00</span>
+        </article>
+        <a class="tarjeta servicio reveal" href="reporte.html">
+          <span class="icono-grande" aria-hidden="true">💡</span>
+          <h2>Alumbrado y reportes</h2>
+          <p class="texto-suave">Informa luminarias dañadas, calles o emergencias locales adjuntando ubicación y fotografía.</p>
+          <span class="etiqueta etiqueta-verde">Atención ciudadana</span>
+        </a>
+      </div>
+
+      <a class="tarjeta servicio reveal" href="tienda.html">
+        <span class="icono-grande" aria-hidden="true">🛒</span>
+        <h2>Paquetes y productos locales</h2>
+        <p class="texto-suave">Apoya a productores y emprendedores de Olá: agrega paquetes al carrito y revisa tu resumen de compra.</p>
+      </a>
+
+      <article class="tarjeta tarjeta-chat reveal">
+        <h2>¿No encuentras lo que buscas?</h2>
+        <p>Nuestro asistente virtual está disponible en todo momento para orientarte sobre servicios, reuniones o reportes.</p>
+        <button class="boton boton-oscuro" type="button" data-abrir-chat>Chat en línea</button>
+      </article>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

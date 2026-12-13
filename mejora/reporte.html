@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reporta incidencias de tu comunidad con ubicación GPS y foto.">
+  <title>Nuevo reporte · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="reporte" data-barra="si" data-chat="si">
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <header class="titulo-pagina reveal">
+        <h1>Nuevo Reporte</h1>
+        <p class="texto-suave">Ayúdanos a mejorar nuestra comunidad informando incidencias en tiempo real.</p>
+      </header>
+
+      <!-- Formulario de reporte a la izquierda y lista de reportes enviados a la derecha -->
+      <div class="columnas-dobles">
+        <form class="formulario tarjeta reveal" id="form-reporte" novalidate>
+          <div class="campo">
+            <label for="categoria">Tipo de problema</label>
+            <select id="categoria" name="categoria"></select>
+            <span class="error-campo" data-para="categoria"></span>
+          </div>
+
+          <div class="campo">
+            <label for="descripcion">Descripción</label>
+            <textarea id="descripcion" name="descripcion" rows="4" placeholder="Describe el problema con el mayor detalle posible..."></textarea>
+            <span class="error-campo" data-para="descripcion"></span>
+          </div>
+
+          <!-- Aqui reporte.js muestra las coordenadas del GPS si el usuario da permiso -->
+          <div class="gps-caja" aria-live="polite">
+            <span class="pill" id="gps-texto">Detectando ubicación...</span>
+          </div>
+
+          <!-- Espacio para subir una imagen y ver la vista previa antes de enviar -->
+          <div class="campo">
+            <label class="boton-foto" for="foto">📷 Agregar foto</label>
+            <input id="foto" name="foto" type="file" accept="image/*" hidden>
+            <img id="foto-vista" alt="Vista previa de la foto del reporte" hidden>
+          </div>
+
+          <p class="mensaje-formulario" id="mensaje-reporte" role="status" hidden></p>
+          <button class="boton boton-primario boton-bloque" type="submit">Enviar Reporte ➤</button>
+        </form>
+
+        <section id="mis-reportes" class="reveal">
+          <h2 class="titulo-seccion">Mis reportes</h2>
+          <p class="texto-suave">Reportes enviados desde este dispositivo.</p>
+          <ul class="lista-vertical" id="lista-reportes"></ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/reporte.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

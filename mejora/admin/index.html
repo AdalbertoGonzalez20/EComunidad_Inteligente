@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Acceso de administración · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/componentes.css">
+  <link rel="stylesheet" href="../css/paginas.css">
+  <link rel="stylesheet" href="../css/escritorio.css">
+</head>
+<body data-pagina="adminAcceso" data-barra="no" data-chat="no">
+  <div class="movil" id="movil">
+    <main class="contenido login" id="contenido">
+      <header class="login-cabecera reveal">
+        <div class="icono-edificio" aria-hidden="true">🔐</div>
+        <h1>Administración</h1>
+        <p class="texto-suave">Acceso solo para el administrador de la plataforma.</p>
+      </header>
+
+      <form class="formulario" id="form-admin-acceso" novalidate>
+        <div class="campo">
+          <label for="usuario">Usuario</label>
+          <input id="usuario" name="usuario" type="text" autocomplete="username">
+          <span class="error-campo" data-para="usuario"></span>
+        </div>
+
+        <div class="campo">
+          <label for="clave">Contraseña</label>
+          <input id="clave" name="clave" type="password" autocomplete="current-password">
+          <span class="error-campo" data-para="clave"></span>
+        </div>
+
+        <p class="mensaje-formulario" id="mensaje-acceso" role="alert" hidden></p>
+        <button class="boton boton-primario boton-bloque" type="submit">Entrar al panel</button>
+      </form>
+
+      <p class="texto-suave"><a href="../inicio.html">← Volver al sitio</a></p>
+    </main>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/almacenamiento.js"></script>
+  <script src="../js/validaciones.js"></script>
+  <script src="../js/interfaz.js"></script>
+  <script src="../js/admin-acceso.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

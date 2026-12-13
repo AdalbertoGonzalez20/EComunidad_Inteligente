@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Perfil y configuración de tu cuenta en Comunidad Inteligente.">
+  <title>Perfil · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="perfil" data-barra="si" data-chat="si">
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <header class="perfil-cabecera reveal">
+        <div class="avatar" id="perfil-iniciales" aria-hidden="true"></div>
+        <h1 id="perfil-nombre"></h1>
+        <p class="texto-suave" id="perfil-correo"></p>
+      </header>
+
+      <!-- Opciones interactivas del perfil controladas por perfil.js -->
+      <ul class="menu-perfil reveal">
+        <li>
+          <button class="fila-menu" id="btn-mis-datos" type="button">
+            <span aria-hidden="true">👤</span>
+            <span><strong>Mis datos</strong><small>Gestiona tu información personal</small></span>
+            <span aria-hidden="true">›</span>
+          </button>
+        </li>
+        <li>
+          <a class="fila-menu" href="reporte.html#mis-reportes">
+            <span aria-hidden="true">🚩</span>
+            <span><strong>Mis reportes</strong><small>Seguimiento de tus solicitudes</small></span>
+            <span aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <button class="fila-menu" id="btn-notificaciones-perfil" type="button">
+            <span aria-hidden="true">🔔</span>
+            <span><strong>Notificaciones</strong><small>Centro de avisos y alertas</small></span>
+            <span aria-hidden="true">›</span>
+          </button>
+        </li>
+        <li>
+          <button class="fila-menu" id="btn-configuracion" type="button">
+            <span aria-hidden="true">⚙️</span>
+            <span><strong>Configuración</strong><small>Privacidad y preferencias</small></span>
+            <span aria-hidden="true">›</span>
+          </button>
+        </li>
+        <li>
+          <a class="fila-menu" href="contacto.html#preguntas">
+            <span aria-hidden="true">❓</span>
+            <span><strong>Ayuda y soporte</strong><small>Preguntas frecuentes y contacto</small></span>
+            <span aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <button class="fila-menu fila-peligro" id="btn-cerrar-sesion" type="button">
+            <span aria-hidden="true">↪</span>
+            <span><strong>Cerrar sesión</strong><small>Finalizar sesión actual</small></span>
+          </button>
+        </li>
+      </ul>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/perfil.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

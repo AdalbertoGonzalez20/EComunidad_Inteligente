@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paquetes y productos locales con carrito de compras y compra simulada.">
+  <title>Paquetes y productos · Comunidad Inteligente</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+  <link rel="stylesheet" href="css/escritorio.css">
+</head>
+<body data-pagina="tienda" data-barra="si" data-chat="si">
+  <div class="movil" id="movil">
+    <main class="contenido" id="contenido">
+      <header class="titulo-pagina reveal">
+        <h1>Paquetes y productos locales</h1>
+        <p class="texto-suave">Apoya a los productores del Distrito de Olá: agrega paquetes a tu carrito, ajusta cantidades y confirma tu pedido.</p>
+      </header>
+
+      <!-- Catalogo a la izquierda y carrito de compras a la derecha -->
+      <div class="columnas-dobles">
+        <section class="reveal">
+          <h2 class="titulo-seccion">Catálogo comunitario</h2>
+          <!-- Rejilla de tarjetas que llena tienda.js con los productos -->
+          <div class="rejilla-2" id="lista-productos"></div>
+        </section>
+
+        <!-- Cuadro del carrito donde se suman productos y se simula la compra -->
+        <section class="tarjeta carrito reveal" aria-labelledby="titulo-carrito">
+          <h2 id="titulo-carrito">Carrito de compras</h2>
+          <p class="texto-suave" id="carrito-cantidad"></p>
+          <ul class="lista-simple" id="carrito-lista"></ul>
+          <div class="carrito-totales">
+            <p><span>Subtotal</span><strong id="carrito-subtotal"></strong></p>
+            <p class="total"><span>Total</span><strong id="carrito-total"></strong></p>
+          </div>
+          <button class="boton boton-primario boton-bloque" type="button" id="btn-finalizar">Finalizar compra</button>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacenamiento.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/tienda.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

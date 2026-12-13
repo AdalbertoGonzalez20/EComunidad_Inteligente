@@ -1,0 +1,871 @@
+/* componentes.css
+ * Yo guardo aqui los estilos que se repiten en varias paginas:
+ * cabecera, menu lateral, barra inferior, botones, tarjetas, formularios,
+ * ventana modal, avisos, chatbot, carrusel y animaciones de aparicion. */
+
+/* ---------- Cabecera ---------- */
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  background: var(--crema-fondo);
+  border-bottom: 1px solid transparent;
+  transition: box-shadow var(--transicion, 0.25s ease), border-color 0.25s ease;
+}
+
+/* Yo agrego una sombra suave cuando la pantalla baja, como efecto de desplazamiento. */
+.encabezado.encogido {
+  border-bottom-color: var(--borde);
+  box-shadow: var(--sombra);
+}
+
+.encabezado .marca {
+  font-weight: 700;
+  color: var(--verde-principal);
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+.btn-icono {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--verde-oscuro);
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-icono:hover,
+.btn-icono:focus-visible {
+  background: var(--verde-muy-suave);
+  outline: none;
+}
+
+/* ---------- Menu lateral (hamburguesa) ---------- */
+.superposicion {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 55;
+}
+
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: min(300px, 85%);
+  background: var(--crema-tarjeta);
+  box-shadow: 4px 0 18px rgba(0, 0, 0, 0.2);
+  padding: 20px 16px;
+  overflow-y: auto;
+  z-index: 60;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+.menu-lateral.abierto {
+  transform: translateX(0);
+}
+
+.menu-titulo {
+  font-size: 1.1rem;
+  color: var(--verde-oscuro);
+  margin-bottom: 14px;
+}
+
+.menu-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-lista a {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 11px 10px;
+  border-radius: var(--radio-pequeno);
+  text-decoration: none;
+  color: var(--texto);
+}
+
+.menu-lista a:hover,
+.menu-lista a:focus-visible {
+  background: var(--verde-muy-suave);
+  outline: none;
+}
+
+/* ---------- Barra inferior ---------- */
+/* Yo oculto el menu superior de escritorio en celular; solo aparece en pantallas grandes. */
+.menu-escritorio {
+  display: none;
+}
+
+.barra-inferior {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: var(--ancho-movil);
+  height: var(--altura-barra, 64px);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  background: var(--crema-tarjeta);
+  border-top: 1px solid var(--borde);
+  z-index: 40;
+}
+
+.barra-inferior a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 0.7rem;
+  color: var(--texto-suave);
+  text-decoration: none;
+}
+
+.barra-inferior a.activo {
+  color: var(--verde-principal);
+  font-weight: 700;
+}
+
+.barra-inferior a.activo .barra-icono {
+  background: var(--verde-suave);
+}
+
+.barra-icono {
+  width: 36px;
+  height: 26px;
+  border-radius: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+/* ---------- Pie de pagina (varias columnas) ---------- */
+.pie {
+  margin-top: 16px;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--borde);
+}
+
+.pie-columnas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 380px) {
+  .pie-columnas {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.pie h3 {
+  font-size: 0.85rem;
+  color: var(--verde-oscuro);
+}
+
+.pie p,
+.pie li {
+  font-size: 0.78rem;
+  color: var(--texto-suave);
+}
+
+.pie ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---------- Botones ---------- */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radio-pequeno);
+  border: 2px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.boton:active {
+  transform: scale(0.98);
+}
+
+.boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.boton-primario {
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+}
+
+.boton-primario:hover {
+  background: #244f29;
+}
+
+.boton-negro {
+  background: #111;
+  color: var(--blanco);
+}
+
+.boton-oscuro {
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+}
+
+.boton-secundario {
+  background: var(--verde-suave);
+  color: var(--verde-oscuro);
+}
+
+.boton-contorno {
+  background: transparent;
+  border-color: var(--verde-oscuro);
+  color: var(--verde-oscuro);
+}
+
+.boton-peligro {
+  background: var(--rojo);
+  color: var(--blanco);
+}
+
+.boton-social {
+  background: var(--blanco);
+  border-color: var(--borde);
+  color: var(--texto);
+  flex: 1;
+}
+
+.boton-bloque {
+  width: 100%;
+}
+
+.boton-pequeno {
+  min-height: 34px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Tarjetas y etiquetas ---------- */
+.tarjeta {
+  background: var(--crema-tarjeta);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 14px;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.tarjeta-alerta {
+  background: var(--rojo-suave);
+  color: #6b1f18;
+  border-radius: var(--radio-pequeno);
+  box-shadow: none;
+}
+
+.tarjeta-alerta .alerta-titulo {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: var(--verde-suave);
+  color: var(--verde-oscuro);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.etiqueta-verde {
+  background: var(--verde-suave);
+  color: var(--verde-oscuro);
+}
+
+.etiqueta-amarilla {
+  background: var(--amarillo);
+  color: #6b5a00;
+}
+
+.etiqueta-rojo {
+  background: var(--rojo-suave);
+  color: #6b1f18;
+}
+
+.etiqueta-naranja {
+  background: #f9d8b4;
+  color: #7a4306;
+}
+
+.etiqueta-gris {
+  background: #e4e4dc;
+  color: #4a4a40;
+}
+
+/* Yo muestro una imagen de marcador con degradado mientras no hay fotos reales en la carpeta img. */
+.imagen-marcador {
+  width: 100%;
+  min-height: 120px;
+  border-radius: var(--radio-pequeno);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  color: rgba(255, 255, 255, 0.92);
+  background: linear-gradient(135deg, #9bd39a, #3d8c40);
+}
+
+.imagen-marcador.cielo {
+  background: linear-gradient(135deg, #bfe3f7, #5fa8d3);
+}
+
+.imagen-marcador.tierra {
+  background: linear-gradient(135deg, #ead2a6, #a9743b);
+}
+
+.imagen-marcador.naranja {
+  background: linear-gradient(135deg, #f9d8b4, #e0852b);
+}
+
+.imagen-marcador.miniatura {
+  min-height: 0;
+  width: 84px;
+  height: 84px;
+  flex: 0 0 84px;
+  font-size: 1.5rem;
+}
+
+/* ---------- Chips (filtros) ---------- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  border: 1px solid var(--verde-oscuro);
+  background: transparent;
+  color: var(--verde-oscuro);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.chip.activo,
+.chip[aria-pressed="true"] {
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+}
+
+/* ---------- Buscador ---------- */
+.buscador {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  padding: 0 14px;
+  min-height: 44px;
+}
+
+.buscador input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  min-width: 0;
+}
+
+/* ---------- Formularios ---------- */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-pequeno);
+  background: var(--blanco);
+  font: inherit;
+  color: var(--texto);
+}
+
+.campo textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: 2px solid var(--verde-claro);
+  border-color: var(--verde-principal);
+}
+
+.campo-invalido {
+  border-color: var(--rojo) !important;
+  background: #fff5f3 !important;
+}
+
+.error-campo {
+  min-height: 1em;
+  font-size: 0.78rem;
+  color: var(--rojo);
+}
+
+.campo-con-boton {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.campo-con-boton input {
+  padding-right: 48px;
+}
+
+.campo-con-boton .btn-icono {
+  position: absolute;
+  right: 4px;
+  width: 36px;
+  height: 36px;
+  font-size: 1rem;
+}
+
+.mensaje-formulario {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--radio-pequeno);
+  font-size: 0.9rem;
+}
+
+.mensaje-formulario.exito {
+  background: var(--verde-suave);
+  color: var(--verde-oscuro);
+}
+
+.mensaje-formulario.error {
+  background: var(--rojo-suave);
+  color: #6b1f18;
+}
+
+.separador {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--texto-suave);
+  font-size: 0.78rem;
+}
+
+.separador::before,
+.separador::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--borde);
+}
+
+/* ---------- Ventana modal ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 80;
+}
+
+.modal-caja {
+  width: 100%;
+  max-width: 380px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--crema-tarjeta);
+  border-radius: var(--radio);
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.modal-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.modal-encabezado h2 {
+  font-size: 1.1rem;
+  color: var(--verde-oscuro);
+}
+
+.modal-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------- Avisos (mensajes rapidos) ---------- */
+.avisos {
+  position: fixed;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92%, 400px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 90;
+  pointer-events: none;
+}
+
+.aviso {
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+  padding: 12px 14px;
+  border-radius: var(--radio-pequeno);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  font-size: 0.9rem;
+  animation: aparecer 0.25s ease;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.aviso.salir {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+.aviso-error {
+  background: var(--rojo);
+}
+
+/* ---------- Chatbot ---------- */
+.chat-fab {
+  position: fixed;
+  right: 16px;
+  bottom: 84px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+  font-size: 1.4rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  z-index: 45;
+}
+
+.chat {
+  position: fixed;
+  right: 12px;
+  bottom: 146px;
+  width: min(360px, calc(100% - 24px));
+  height: min(70vh, 480px);
+  display: flex;
+  flex-direction: column;
+  background: var(--crema-tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  z-index: 50;
+  overflow: hidden;
+}
+
+.chat-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+}
+
+.chat-mensajes {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.burbuja {
+  max-width: 85%;
+  padding: 9px 12px;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  animation: aparecer 0.25s ease;
+}
+
+.burbuja-bot {
+  align-self: flex-start;
+  background: var(--verde-muy-suave);
+  border-bottom-left-radius: 4px;
+}
+
+.burbuja-usuario {
+  align-self: flex-end;
+  background: var(--verde-principal);
+  color: var(--blanco);
+  border-bottom-right-radius: 4px;
+}
+
+.burbuja-enlace {
+  display: inline-block;
+  margin-top: 6px;
+  font-weight: 700;
+}
+
+.chat-rapidas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 12px 8px;
+}
+
+.chat-formulario {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--borde);
+  background: var(--blanco);
+}
+
+.chat-formulario input {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-pequeno);
+  padding: 8px 10px;
+  font: inherit;
+}
+
+/* ---------- Carrusel automatico ---------- */
+.slider {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radio);
+  background: var(--crema-tarjeta);
+  box-shadow: var(--sombra);
+}
+
+.slider-pista {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slider-diapositiva {
+  min-width: 100%;
+  padding: 10px;
+}
+
+.slider-diapositiva .imagen-marcador {
+  min-height: 150px;
+}
+
+.slider-texto {
+  padding: 10px 4px 4px;
+}
+
+.slider-controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 10px 12px;
+}
+
+.slider-flecha {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--verde-oscuro);
+  background: transparent;
+  color: var(--verde-oscuro);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.slider-puntos {
+  display: flex;
+  gap: 6px;
+}
+
+.punto {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: var(--borde);
+  padding: 0;
+  cursor: pointer;
+}
+
+.punto.activo {
+  background: var(--verde-oscuro);
+}
+
+/* ---------- Animaciones de aparicion al desplazarse ---------- */
+.js-activo .reveal:not(.visible) {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.reveal {
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Yo respeto a quien prefiere menos movimiento en pantalla. */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .js-activo .reveal:not(.visible) {
+    transition: none;
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Mejoras de accesibilidad y estados interactivos */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--verde-primario, #1b5e20);
+  outline-offset: 2px;
+}
+
+.boton,
+.acceso,
+.tarjeta {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.boton:active,
+.acceso:active {
+  transform: scale(0.98);
+}
+
+/* ---------- Imagenes reales y etiquetas de precios promocionales ---------- */
+/* Alinea el logotipo junto al nombre del portal en la barra superior */
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.marca-logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--borde);
+}
+
+/* Hace que las fotos del carrusel y tarjetas se recorten sin deformarse */
+.imagen-real {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: var(--radio-pequeno);
+  display: block;
+}
+
+.imagen-real.miniatura {
+  width: 84px;
+  height: 84px;
+  flex: 0 0 84px;
+}
+
+.destacado-tarjeta .imagen-real {
+  height: 190px;
+  border-radius: 0;
+}
+
+.slider-diapositiva .imagen-real {
+  height: 170px;
+}
+
+/* Muestra el precio anterior tachado junto al precio con descuento */
+.precio-tachado {
+  text-decoration: line-through;
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+  margin-right: 6px;
+}
+
+.precio-promo {
+  color: var(--verde-oscuro);
+  font-weight: 800;
+}

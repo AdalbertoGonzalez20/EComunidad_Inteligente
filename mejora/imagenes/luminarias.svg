@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Iluminación LED comunitaria">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f3a52"/>
+      <stop offset="100%" stop-color="#4e7994"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4b8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fff4b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#sky)"/>
+  <circle cx="480" cy="80" r="24" fill="#fdfbd6" opacity="0.85"/>
+  <path d="M0 265 Q180 235 360 260 T600 250 L600 360 L0 360 Z" fill="#2e6234"/>
+  <rect x="0" y="290" width="600" height="70" fill="#445247"/>
+  <rect x="0" y="320" width="600" height="8" fill="#d6d9b2" opacity="0.6"/>
+  <circle cx="195" cy="145" r="78" fill="url(#glow)"/>
+  <circle cx="425" cy="165" r="68" fill="url(#glow)"/>
+  <rect x="160" y="130" width="10" height="165" fill="#223026"/>
+  <path d="M165 130 L205 130 L205 142 L185 142" fill="none" stroke="#223026" stroke-width="8" stroke-linecap="round"/>
+  <rect x="182" y="138" width="28" height="10" rx="5" fill="#fff4b8"/>
+  <rect x="390" y="150" width="10" height="145" fill="#223026"/>
+  <path d="M395 150 L435 150 L435 162 L415 162" fill="none" stroke="#223026" stroke-width="8" stroke-linecap="round"/>
+  <rect x="412" y="158" width="28" height="10" rx="5" fill="#fff4b8"/>
+  <circle cx="95" cy="245" r="36" fill="#3d8c40"/>
+  <circle cx="520" cy="242" r="40" fill="#3d8c40"/>
+</svg>

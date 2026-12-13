@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Paquete de semillas para huerto casero">
+  <rect width="600" height="360" fill="#e8f7de"/>
+  <rect x="0" y="275" width="600" height="85" fill="#c7b28f"/>
+  <rect x="170" y="95" width="120" height="185" rx="12" fill="#ffffff" stroke="#3d8c40" stroke-width="4"/>
+  <circle cx="230" cy="175" r="34" fill="#cdeec4"/>
+  <circle cx="230" cy="175" r="18" fill="#d6453a"/>
+  <rect x="310" y="110" width="120" height="175" rx="12" fill="#fffde9" stroke="#2e6234" stroke-width="4"/>
+  <circle cx="370" cy="182" r="34" fill="#cdeec4"/>
+  <path d="M370 202 L370 165" stroke="#2e6234" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="358" cy="172" rx="12" ry="7" fill="#3d8c40"/>
+  <ellipse cx="382" cy="172" rx="12" ry="7" fill="#7fc47a"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Asamblea comunitaria">
+  <rect width="600" height="360" fill="#fffde9"/>
+  <rect x="60" y="45" width="480" height="215" rx="16" fill="#e8f7de" stroke="#cdeec4" stroke-width="4"/>
+  <rect x="195" y="75" width="210" height="105" rx="10" fill="#ffffff" stroke="#3d8c40" stroke-width="4"/>
+  <line x1="225" y1="108" x2="375" y2="108" stroke="#7fc47a" stroke-width="8" stroke-linecap="round"/>
+  <line x1="225" y1="132" x2="345" y2="132" stroke="#cdeec4" stroke-width="8" stroke-linecap="round"/>
+  <line x1="225" y1="154" x2="320" y2="154" stroke="#cdeec4" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#2e6234">
+    <circle cx="170" cy="240" r="24"/>
+    <path d="M135 315 C135 278 205 278 205 315 Z"/>
+    <circle cx="300" cy="235" r="26" fill="#3d8c40"/>
+    <path d="M262 315 C262 275 338 275 338 315 Z" fill="#3d8c40"/>
+    <circle cx="430" cy="240" r="24" fill="#e0852b"/>
+    <path d="M395 315 C395 278 465 278 465 315 Z" fill="#e0852b"/>
+  </g>
+</svg>

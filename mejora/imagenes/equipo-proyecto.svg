@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Equipo del proyecto universitario">
+  <rect width="600" height="360" fill="#e8f7de"/>
+  <rect x="75" y="250" width="450" height="20" rx="8" fill="#b98344"/>
+  <g transform="translate(155,75)">
+    <circle cx="65" cy="45" r="28" fill="#2e6234"/>
+    <path d="M22 145 C22 95 108 95 108 145 Z" fill="#3d8c40"/>
+    <rect x="25" y="128" width="82" height="50" rx="6" fill="#223026"/>
+    <rect x="33" y="136" width="66" height="34" rx="3" fill="#fdfbd6"/>
+  </g>
+  <g transform="translate(315,75)">
+    <circle cx="65" cy="45" r="28" fill="#e0852b"/>
+    <path d="M22 145 C22 95 108 95 108 145 Z" fill="#2e6234"/>
+    <rect x="25" y="128" width="82" height="50" rx="6" fill="#223026"/>
+    <rect x="33" y="136" width="66" height="34" rx="3" fill="#cdeec4"/>
+  </g>
+</svg>

@@ -1,0 +1,180 @@
+/* base.css
+ * Yo defino aqui las variables de color, la tipografia y la estructura general
+ * de la pantalla movil. Este archivo se carga primero en todas las paginas. */
+
+:root {
+  /* Yo tomo estos colores de las capturas del diseño de Figma (son valores aproximados). */
+  --verde-oscuro: #2e6234;
+  --verde-principal: #3d8c40;
+  --verde-claro: #7fc47a;
+  --verde-suave: #cdeec4;
+  --verde-muy-suave: #e8f7de;
+  --crema-fondo: #fdfbd6;
+  --crema-tarjeta: #fffde9;
+  --texto: #1f2d1f;
+  --texto-suave: #5d6e5d;
+  --borde: #d6d9b2;
+  --rojo: #b03a2e;
+  --rojo-suave: #f4b1a8;
+  --naranja: #e0852b;
+  --amarillo: #f2e28a;
+  --blanco: #ffffff;
+
+  /* Yo guardo las medidas en variables para cambiarlas en un solo lugar. */
+  --radio: 16px;
+  --radio-pequeno: 10px;
+  --sombra: 0 2px 8px rgba(31, 45, 31, 0.10);
+  --altura-barra: 64px;
+  --ancho-movil: 430px;
+  --fuente: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Yo uso box-sizing en todo el documento para que el modelo de caja sea predecible. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Yo hago que el atributo hidden siempre oculte el elemento, aunque otra clase diga lo contrario. */
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente);
+  color: var(--texto);
+  background: #e9e8c8;
+  min-height: 100vh;
+  line-height: 1.45;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--verde-oscuro);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+/* Yo simulo la pantalla de un celular centrada en la pagina.
+ * En un telefono real la columna ocupa todo el ancho disponible. */
+.movil {
+  position: relative;
+  max-width: var(--ancho-movil);
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--crema-fondo);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 500px) {
+  .movil {
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Yo dejo espacio abajo para que la barra inferior no tape el contenido. */
+.contenido {
+  flex: 1 1 auto;
+  padding: 12px 16px calc(var(--altura-barra) + 28px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Yo uso Flexbox para las filas de elementos. */
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fila-entre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Yo uso CSS Grid para las rejillas de tarjetas. */
+.rejilla-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* Yo apilo las columnas una debajo de otra en celular. En computadora las separo (ver escritorio.css). */
+.columnas-dobles,
+.columna {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lista-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-simple {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.oculto {
+  display: none !important;
+}
+
+.texto-suave {
+  color: var(--texto-suave);
+}
+
+.titulo-seccion {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--verde-oscuro);
+}
+
+.titulo-pagina h1 {
+  font-size: 1.6rem;
+  color: var(--verde-oscuro);
+}
+
+.vacio {
+  text-align: center;
+  color: var(--texto-suave);
+  padding: 16px;
+}
+
+/* Yo ajusto la rejilla en telefonos muy pequeños para que las tarjetas no se aplasten. */
+@media (max-width: 340px) {
+  .rejilla-2 {
+    grid-template-columns: 1fr;
+  }
+}
