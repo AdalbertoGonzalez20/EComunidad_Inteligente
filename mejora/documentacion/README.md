@@ -10,5 +10,4 @@ Esta carpeta reúne todos los entregables documentales exigidos en el documento 
 6. **[05_Guion_Sustentacion.md](05_Guion_Sustentacion.md):** Guion paso a paso con los **14 puntos de demostración en vivo (Sección G)**.
 
 ## Qué personalizar antes de entregar
-* Colocar los **2 nombres completos y cédulas** en la portada del informe (`04_Informe_Final_Proyecto.md` y `04_Informe_Final_Imprimible.html`) y en `mejora/nosotros.html`.
-* Agregar las **capturas de pantalla** de su navegador en el Anexo de Evidencias (Sección F.3) antes de generar la entrega final en PDF.
+* Agregar sus **capturas de pantalla** tomadas en el navegador dentro del Anexo de Evidencias (Sección F.3) antes de generar la entrega final en PDF (los nombres de **Gabriel Quesada** y **Adalberto González**, los datos reales de la encuesta `N = 28` y los antecedentes ya están integrados).

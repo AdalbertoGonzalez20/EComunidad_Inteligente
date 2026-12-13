@@ -19,8 +19,8 @@
 Celisbeth Martínez  
 
 **ESTUDIANTES:**  
-* `[Nombre completo del Integrante 1]` — Cédula: `[X-XXX-XXXX]`  
-* `[Nombre completo del Integrante 2]` — Cédula: `[X-XXX-XXXX]`  
+* Gabriel Quesada  
+* Adalberto González  
 
 **GRUPO:** 6LS121  
 **FECHA DE ENTREGA:** 14 de diciembre de 2026  
@@ -37,7 +37,7 @@ A lo largo de este informe se detallan las fases que guiaron el proyecto, abarca
 ---
 
 ## 3. Planteamiento del problema
-En las comunidades del Distrito de Olá, provincia de Coclé, la difusión de información de interés público —tales como horarios y rutas de recolección de desechos sólidos, mantenimientos programados en la red de agua potable, estado del alumbrado público y convocatorias a asambleas o comités vecinales— suele realizarse mediante canales informales o fragmentados, como avisos verbales, comunicados impresos o publicaciones dispersas en mensajería y redes sociales. Como consecuencia, una parte importante de la población no se entera a tiempo de cambios operativos o actividades comunitarias relevantes.
+En las comunidades del Distrito de Olá, provincia de Coclé, la difusión de información de interés público —tales como horarios y rutas de recolección de desechos sólidos, mantenimientos programados en la red de agua potable, estado del alumbrado público y convocatorias a asambleas o comités vecinales— suele realizarse principalmente mediante redes sociales informales (Facebook), cadenas de mensajería (WhatsApp) y avisos físicos. Aunque estos medios permiten compartir comunicados, presentan limitaciones notables de rapidez, organización, centralización y alcance; como consecuencia, una parte importante de la población no se entera oportunamente de cambios operativos o actividades comunitarias relevantes.
 
 Por otro lado, los residentes carecen de una plataforma digital unificada que les permita registrar incidencias locales (luminarias dañadas, fugas de agua, acumulación de residuos) de forma ordenada, indicando categoría, descripción detallada, fotografía de respaldo y ubicación aproximada mediante GPS. Esta ausencia dificulta el seguimiento oportuno de los casos por parte de quienes administran o coordinan la respuesta comunitaria.
 
@@ -72,8 +72,14 @@ Investigar, diseñar y desarrollar una plataforma web interactiva denominada **C
 
 ## 6. Marco teórico
 
-### 6.1. Plataformas web comunitarias y participación ciudadana
-Los portales digitales comunitarios constituyen herramientas clave de gobierno abierto local y organización vecinal, ya que centralizan avisos oficiales, facilitan la rendición de cuentas en asambleas y ofrecen canales estructurados para que la ciudadanía reporte problemas cotidianos de infraestructura y servicios básicos (Organización de los Estados Americanos [OEA], 2020). Su efectividad depende de presentar la información con lenguaje claro y rutas de navegación directas.
+### 6.1. Plataformas web comunitarias, antecedentes y participación ciudadana
+Los portales digitales comunitarios constituyen herramientas clave de gobierno abierto local y organización vecinal, ya que centralizan avisos oficiales, facilitan la rendición de cuentas en asambleas y ofrecen canales estructurados para que la ciudadanía reporte problemas cotidianos de infraestructura y servicios básicos (Organización de los Estados Americanos [OEA], 2020).
+
+En la revisión documental previa no se identificaron plataformas desarrolladas en Panamá que integraran en un solo sistema noticias municipales, reuniones comunitarias, horarios de recolección de basura, reportes ciudadanos y comercio local para distritos como Olá. Sin embargo, a nivel internacional existen referentes consolidados que sirvieron de base conceptual:
+
+* **Open311 / 311 Mobile App (Estados Unidos):** Estándar y aplicación utilizada en distintas ciudades para gestionar reportes ciudadanos sobre alumbrado público, basura e infraestructura municipal con seguimiento de solicitudes (Open311, 2026).
+* **FixMyStreet (Reino Unido):** Plataforma creada por *mySociety* que facilita el reporte de incidencias comunitarias mediante geolocalización y mapas interactivos entre vecinos y autoridades responsables (mySociety, 2026).
+* **SeeClickFix (Estados Unidos):** Herramienta implementada en gobiernos locales para el seguimiento de solicitudes ciudadanas, notificaciones y difusión de comunicados comunitarios (CivicPlus, 2026).
 
 ### 6.2. Fundamentos de HTML5, CSS3 y diseño web responsivo
 **HTML5** establece la estructura semántica de las páginas mediante etiquetas con significado explícito (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) y controles nativos de formulario y accesibilidad (`aria-label`, `aria-live`, `role`), favoreciendo tanto la lectura por navegadores como por tecnologías de asistencia (World Wide Web Consortium [W3C], 2021).
@@ -92,9 +98,11 @@ Según Nielsen (2020), la usabilidad determina el grado en que un usuario puede 
 ---
 
 ## 7. Metodología
-El proyecto se ejecutó bajo la metodología de **Aprendizaje Basado en Proyectos (ABP)** con enfoque de investigación aplicada, estructurada en seis fases progresivas:
+El proyecto corresponde a un estudio **descriptivo y aplicado** ejecutado bajo la metodología de **Aprendizaje Basado en Proyectos (ABP)**, dando continuidad funcional al trabajo de investigación estudiantil *"Propuesta de diseño de un Sistema Comunitario Digital"* (Quesada et al., 2026), en el cual se recomendó evolucionar el prototipo no funcional hacia una versión funcional. Se consideraron como *variable independiente* el uso de la plataforma digital comunitaria y como *variables dependientes* el acceso a información municipal, la participación ciudadana, la comunicación entre autoridades y vecinos, y el conocimiento de servicios locales.
 
-1. **Fase 1 – Investigación y diagnóstico del entorno:** Se seleccionó el contexto del Distrito de Olá (Coclé), se revisaron fuentes documentales sobre portales ciudadanos y estándares web, se identificó el público beneficiario y se aplicó una encuesta diagnóstica piloto para precisar las necesidades prioritarias.
+Como instrumentos y materiales se emplearon **encuestas digitales en Google Forms**, tabulación y análisis estadístico en **Microsoft Excel**, prototipado inicial de interfaces en **Figma** y desarrollo web con navegadores modernos, organizados en seis fases progresivas:
+
+1. **Fase 1 – Investigación y diagnóstico del entorno:** Se seleccionó el contexto del Distrito de Olá (Coclé), se revisaron antecedentes nacionales e internacionales, se identificó el público beneficiario y se aplicó una encuesta digital (`N = 28`) para precisar las necesidades prioritarias.
 2. **Fase 2 – Planificación y diseño de la plataforma:** Se definieron el nombre (*Comunidad Inteligente*), propósito y alcance; se levantaron los requerimientos funcionales y no funcionales; se trazó el mapa de navegación y la paleta visual verde/crema; y se diseñó la estructura del panel administrativo y las carpetas del proyecto.
 3. **Fase 3 – Desarrollo de la plataforma web:** Se construyeron las páginas principales y secundarias con HTML5, se maquetaron las hojas CSS móviles y de escritorio con Flexbox y Grid, y se programaron la navegación responsiva, el carrusel automático, la tienda con carrito de compras, el formulario de contacto y el juego educativo de memoria.
 4. **Fase 4 – Integración de funcionalidades avanzadas y CMS:** Se implementó el acceso privado de administrador, el panel administrativo con módulo CMS completo (noticias, promociones, eventos, anuncios y productos), el chatbot en burbujas por palabras clave, el buscador, los filtros combinados, favoritos, mapa de reportes y preguntas frecuentes.
@@ -104,18 +112,27 @@ El proyecto se ejecutó bajo la metodología de **Aprendizaje Basado en Proyecto
 ---
 
 ## 8. Resultados del diagnóstico
-Con el propósito de alinear el diseño de la plataforma a las condiciones reales de los usuarios, se analizó la consulta diagnóstica piloto aplicada a **20 participantes** vinculados al entorno comunitario (vecinos, jóvenes estudiantes y pequeños comerciantes):
+Con el objetivo de conocer la percepción ciudadana sobre la necesidad e interés en una plataforma comunitaria digital, se aplicó una encuesta estructurada en **Google Forms** (analizada en Microsoft Excel) a **28 participantes** de distintos grupos etarios y niveles de experiencia tecnológica:
 
-| Dimensión evaluada | Resultado obtenido | Decisión de diseño adoptada en la plataforma |
+### 8.1. Distribución por rango de edad (`N = 28`)
+| Rango de edad | Cantidad | Porcentaje |
+| :--- | :---: | :---: |
+| 15 a 20 años | 11 | 39 % |
+| 21 a 30 años | 9 | 32 % |
+| 31 a 50 años | 6 | 21 % |
+| Más de 50 años | 2 | 7 % |
+| **Total** | **28** | **100 %** |
+
+### 8.2. Adopción tecnológica, canales actuales y decisiones de diseño
+| Dimensión evaluada | Resultado real obtenido (`N = 28`) | Decisión de diseño adoptada en la plataforma |
 | :--- | :--- | :--- |
-| **Medio de acceso principal** | 85 % teléfono celular · 15 % computadora | Priorizar diseño *mobile-first* con menú hamburguesa lateral y barra inferior fija, junto con adaptación a escritorio (`>= 900px`). |
-| **Información sobre recolección y agua** | 70 % indicó enterarse tarde o por terceros | Mostrar alerta comunitaria en `inicio.html`, tarjeta de próxima recolección, calendario mensual y guía de residuos en `recoleccion.html`. |
-| **Reporte de fallas comunitarias** | 75 % no sabe a dónde acudir ni cómo indicar ubicación | Implementar formulario en `reporte.html` con categorías, fotografía, captura automática de GPS y visualización en `mapa.html`. |
-| **Difusión de noticias y reuniones** | 80 % desea consultar avisos filtrados por tema | Crear `novedades.html` con buscador, chips por tipo, selector de categoría y favoritos; y `reuniones.html` con confirmación y propuestas. |
-| **Promoción de productos locales** | 65 % mostró interés en comprar o encargar productos locales | Desarrollar `tienda.html` con catálogo comunitario y carrito dinámico, más tarjetas de promociones vigentes en `inicio.html`. |
-| **Facilidad de uso y orientación** | 90 % prefiere orientación rápida dentro del mismo sitio | Integrar el chatbot flotante en todas las páginas públicas y la lista desplegable de preguntas frecuentes en `contacto.html`. |
+| **Disponibilidad de teléfono inteligente (*smartphone*)** | **Sí: 24 (86 %)** · No: 4 (14 %) | Priorizar diseño *mobile-first* con menú hamburguesa lateral y barra inferior fija, manteniendo vista completa de escritorio (`>= 900px`). |
+| **Frecuencia de uso de aplicaciones móviles** | **Sí: 23 (82 %)** · No: 5 (18 %) | Diseñar navegación intuitiva con íconos reconocibles, accesos rápidos en Inicio y orientación guiada mediante chatbot. |
+| **Medios actuales de comunicación comunitaria** | **WhatsApp y Facebook** (medios predominantes) | Centralizar comunicados oficiales en un portal único con buscador, chips por tipo, categorías y favoritos para evitar dispersión. |
+| **Percepción sobre información municipal** | Solo llega de forma adecuada *en algunas ocasiones* | Mostrar alerta comunitaria destacada en `inicio.html`, tarjeta de próxima recolección, calendario mensual y notificaciones. |
+| **Reportes y promoción local** | Dificultad para reportar fallas y falta de vitrina local | Implementar formulario en `reporte.html` con GPS y foto, mapa interactivo (`mapa.html`) y tienda local con promociones vigentes. |
 
-En síntesis, el diagnóstico confirmó que el público beneficiario —conformado por residentes del distrito, emprendedores/productores locales y líderes o administradores comunitarios— necesita una herramienta ligera, intuitiva desde el celular y capaz de reflejar cambios de forma inmediata.
+En síntesis, el diagnóstico confirmó que la mayoría de la población consultada cuenta con teléfono inteligente (86 %) y hábito de uso de herramientas digitales (82 %), por lo que una plataforma web responsiva y centralizada atiende eficazmente las necesidades de residentes, productores locales y administradores comunitarios.
 
 ---
 
@@ -220,15 +237,23 @@ Para garantizar la calidad de la plataforma antes de la entrega final se ejecuta
 
 ## 17. Referencias bibliográficas (APA, séptima edición)
 
+CivicPlus. (2026). *SeeClickFix 311 CRM request management software for government*. https://www.civicplus.com/seeclickfix-311-crm/
+
 MDN Web Docs. (2024a). *CSS: Cascading Style Sheets — Flexbox and Grid Layout*. Mozilla Foundation. https://developer.mozilla.org/en-US/docs/Web/CSS
 
 MDN Web Docs. (2024b). *JavaScript Guide & Web APIs (DOM, Geolocation, Intersection Observer)*. Mozilla Foundation. https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
 MDN Web Docs. (2024c). *Web Storage API: localStorage y sessionStorage*. Mozilla Foundation. https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
 
+mySociety. (2026). *FixMyStreet platform*. https://www.fixmystreet.com/
+
 Nielsen, J. (2020). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
+Open311. (2026). *What is Open311?* https://www.open311.org/learn/
+
 Organización de los Estados Americanos. (2020). *Guía práctica de gobierno abierto municipal y participación ciudadana*. OEA. https://www.oas.org/
+
+Quesada, G., González, A., & Santana, D. (2026). *Propuesta de diseño de un Sistema Comunitario Digital*. Jornada de Iniciación Científica (JIC-Nacional 2026), Universidad Tecnológica de Panamá.
 
 Universidad Tecnológica de Panamá. (2026). *Guía de proyecto semestral: Desarrollo de Software V (FC-FISC-1-8-2016)*. Facultad de Ingeniería de Sistemas Computacionales.
 

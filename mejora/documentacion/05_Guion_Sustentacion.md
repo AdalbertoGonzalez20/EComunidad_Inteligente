@@ -16,7 +16,7 @@
 * **Por qué esta solución:** Con HTML5, CSS3 y JavaScript puro ofrecemos un portal responsivo sin costos de servidor que une información, participación ciudadana y comercio local.
 
 ### 2. Resultados de la investigación
-* **Qué explicar:** Mencionar el diagnóstico de necesidades (85 % acceso por celular, dificultad para enterarse de rutas y reportar incidencias, alto interés en catálogo local y chat de orientación) y cómo cada hallazgo definió los módulos del sitio.
+* **Qué explicar:** Comentar la encuesta real aplicada en Google Forms y analizada en Excel (`N = 28` participantes de distintos rangos de edad): el **86 %** cuenta con smartphone, el **82 %** usa aplicaciones con frecuencia y actualmente dependen de WhatsApp y Facebook (información dispersa). Explicar cómo este proyecto evoluciona el prototipo no funcional de Figma (JIC 2026) hacia una plataforma web funcional.
 
 ### 3. Diseño y estructura de la plataforma
 * **Qué mostrar:** Mostrar brevemente la organización de carpetas (`mejora/`: HTML por pantalla, `css/` modular, `js/` separado por funcionalidad, `imagenes/` y `admin/`). Explicar el uso de Flexbox, CSS Grid y paleta institucional verde/crema.

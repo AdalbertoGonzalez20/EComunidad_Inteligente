@@ -191,8 +191,8 @@
         <p><strong>Grupo:</strong> 6LS121</p>
         <p><strong>Integrantes:</strong></p>
         <ul>
-          <li>[Nombre completo Integrante 1] — Cédula: [X-XXX-XXXX]</li>
-          <li>[Nombre completo Integrante 2] — Cédula: [X-XXX-XXXX]</li>
+          <li>Gabriel Quesada</li>
+          <li>Adalberto González</li>
         </ul>
       </div>
 
@@ -209,7 +209,7 @@
 
     <!-- 3. PLANTEAMIENTO DEL PROBLEMA -->
     <h2 class="seccion">3. Planteamiento del problema</h2>
-    <p>En las comunidades del Distrito de Olá, provincia de Coclé, la difusión de información de interés público —como horarios y rutas de recolección de desechos sólidos, mantenimientos programados en la red de agua potable, estado del alumbrado y convocatorias a asambleas o comités vecinales— suele realizarse mediante canales informales o fragmentados, tales como avisos verbales, carteles impresos o publicaciones dispersas en redes sociales. Como consecuencia, una parte importante de la población no se entera oportunamente de cambios operativos o actividades comunitarias relevantes.</p>
+    <p>En las comunidades del Distrito de Olá, provincia de Coclé, la difusión de información de interés público —como horarios y rutas de recolección de desechos sólidos, mantenimientos programados en la red de agua potable, estado del alumbrado y convocatorias a asambleas o comités vecinales— suele realizarse principalmente mediante redes sociales informales (Facebook), cadenas de mensajería (WhatsApp) y avisos físicos. Aunque estos medios permiten compartir comunicados, presentan limitaciones notables de rapidez, organización, centralización y alcance; como consecuencia, una parte importante de la población no se entera oportunamente de cambios operativos o actividades comunitarias relevantes.</p>
     <p>Por otro lado, los residentes carecen de una plataforma digital unificada que les permita registrar incidencias locales (luminarias dañadas, fugas de agua, acumulación de basura) de forma ordenada, indicando categoría, descripción detallada, fotografía de respaldo y ubicación aproximada mediante GPS, lo cual dificulta el seguimiento de los casos por parte de quienes administran la respuesta comunitaria.</p>
     <p>De forma paralela, los pequeños productores agrícolas, emprendedores y artesanos del distrito no disponen de un catálogo digital comunitario que reúna sus productos, paquetes y promociones vigentes en un formato claro y accesible desde teléfonos celulares. Esta situación evidencia la necesidad de desarrollar una solución web integral que conecte información, participación ciudadana, educación ambiental y comercio local en un mismo entorno.</p>
 
@@ -238,16 +238,16 @@
 
     <!-- 6. MARCO TEÓRICO -->
     <h2 class="seccion">6. Marco teórico</h2>
-    <p><strong>Portales ciudadanos y gobierno abierto local:</strong> Las plataformas digitales comunitarias fortalecen la transparencia y la participación vecinal al centralizar avisos oficiales, facilitar la convocatoria a asambleas y ofrecer canales estructurados para reportar incidencias de infraestructura y servicios básicos (Organización de los Estados Americanos [OEA], 2020).</p>
+    <p><strong>Portales ciudadanos, antecedentes y gobierno abierto local:</strong> Las plataformas digitales comunitarias fortalecen la transparencia y la participación vecinal al centralizar avisos oficiales y ofrecer canales estructurados para reportar incidencias (Organización de los Estados Americanos [OEA], 2020). En la revisión documental previa no se hallaron aplicaciones desarrolladas en Panamá que integraran en un solo sitio noticias municipales, reuniones, recolección de basura, reportes y comercio local para distritos como Olá; sin embargo, destacan referentes internacionales como <strong>Open311 / 311 Mobile App</strong> (EE. UU., gestión de reportes municipales; Open311, 2026), <strong>FixMyStreet</strong> (Reino Unido, reportes georreferenciados con mapas; mySociety, 2026) y <strong>SeeClickFix</strong> (EE. UU., seguimiento ciudadano y comunicados; CivicPlus, 2026).</p>
     <p><strong>Estándares HTML5 y CSS3:</strong> HTML5 aporta estructura semántica mediante etiquetas explícitas y atributos de accesibilidad que mejoran la comprensión del documento por navegadores y tecnologías de asistencia (W3C, 2021). CSS3 permite controlar el Modelo de Caja (<code>box-sizing: border-box</code>), la distribución flexible unidimensional con Flexbox, rejillas bidimensionales con CSS Grid Layout, variables globales y Media Queries para adaptar la interfaz entre móvil y escritorio (MDN Web Docs, 2024a).</p>
     <p><strong>JavaScript, Web Storage y CMS:</strong> JavaScript habilita la interactividad del lado del cliente mediante manipulación del DOM, delegación de eventos, validaciones con expresiones regulares y APIs del navegador como <code>IntersectionObserver</code> y <code>Geolocation</code> (MDN Web Docs, 2024b). Un Sistema de Gestión de Contenidos (CMS) permite administrar publicaciones sin editar código fuente; en prototipos cliente-navegador, la API <code>localStorage</code> y <code>sessionStorage</code> almacenan registros en JSON para reflejar cambios inmediatamente en el sitio público (MDN Web Docs, 2024c).</p>
     <p><strong>Usabilidad web:</strong> De acuerdo con Nielsen (2020), la usabilidad evalúa la facilidad de aprendizaje, eficiencia, memorabilidad, prevención de errores y satisfacción del usuario al interactuar con una interfaz.</p>
 
     <!-- 7. METODOLOGÍA -->
     <h2 class="seccion">7. Metodología</h2>
-    <p>El proyecto se desarrolló bajo la metodología de <strong>Aprendizaje Basado en Proyectos (ABP)</strong> con enfoque de investigación aplicada en seis fases progresivas:</p>
+    <p>El proyecto corresponde a un estudio <strong>descriptivo y aplicado</strong> bajo la metodología de <strong>Aprendizaje Basado en Proyectos (ABP)</strong>, dando continuidad funcional al trabajo previo <em>"Propuesta de diseño de un Sistema Comunitario Digital"</em> (Quesada et al., 2026), donde se recomendó evolucionar el prototipo no funcional hacia una versión funcional. Se consideraron como variable independiente el uso de la plataforma comunitaria y como variables dependientes el acceso a información municipal, la participación ciudadana, la comunicación autoridades-vecinos y el conocimiento de servicios locales. Se utilizaron encuestas digitales en <strong>Google Forms</strong>, análisis en <strong>Microsoft Excel</strong> y prototipos iniciales en <strong>Figma</strong> en seis fases:</p>
     <ol>
-      <li><strong>Fase 1 – Investigación y diagnóstico del entorno:</strong> Selección del Distrito de Olá, revisión documental, definición del público beneficiario y aplicación de una encuesta diagnóstica piloto.</li>
+      <li><strong>Fase 1 – Investigación y diagnóstico del entorno:</strong> Selección del Distrito de Olá, revisión de antecedentes nacionales e internacionales, definición del público beneficiario y aplicación de una encuesta digital (<code>N = 28</code>).</li>
       <li><strong>Fase 2 – Planificación y diseño de la plataforma:</strong> Definición de nombre, alcance, requerimientos funcionales y no funcionales, mapa de navegación, paleta visual, estructura del panel administrativo y organización de carpetas.</li>
       <li><strong>Fase 3 – Desarrollo de la plataforma web:</strong> Codificación HTML5 semántica, maquetación CSS3 móvil y de escritorio (Flexbox y Grid) e implementación de navegación responsiva, slider automático, tienda con carrito, contacto y juego educativo.</li>
       <li><strong>Fase 4 – Funcionalidades avanzadas y CMS:</strong> Implementación de login administrativo, CMS completo (noticias, promociones, eventos, anuncios y productos), chatbot por palabras clave, buscador, filtros, favoritos, mapa y preguntas frecuentes.</li>
@@ -257,21 +257,20 @@
 
     <!-- 8. RESULTADOS DEL DIAGNÓSTICO -->
     <h2 class="seccion">8. Resultados del diagnóstico</h2>
-    <p>Con base en la consulta diagnóstica piloto aplicada a <strong>20 participantes</strong> vinculados al entorno comunitario (residentes, estudiantes y pequeños comerciantes), se identificaron las prioridades que guiaron el diseño:</p>
+    <p>Con el objetivo de conocer la percepción ciudadana sobre una plataforma comunitaria digital, se aplicó una encuesta en <strong>Google Forms</strong> (analizada en Microsoft Excel) a <strong>28 participantes</strong> de diferentes rangos de edad: 15 a 20 años (<strong>11 · 39 %</strong>), 21 a 30 años (<strong>9 · 32 %</strong>), 31 a 50 años (<strong>6 · 21 %</strong>) y más de 50 años (<strong>2 · 7 %</strong>):</p>
     <table>
       <thead>
-        <tr><th>Dimensión evaluada</th><th>Hallazgo principal</th><th>Decisión de diseño adoptada</th></tr>
+        <tr><th>Dimensión evaluada</th><th>Resultado real obtenido (<code>N = 28</code>)</th><th>Decisión de diseño adoptada</th></tr>
       </thead>
       <tbody>
-        <tr><td>Medio de acceso principal</td><td>85 % teléfono celular · 15 % computadora</td><td>Diseño <em>mobile-first</em> con menú hamburguesa y barra inferior fija, junto con adaptación a escritorio (<code>&gt;= 900px</code>).</td></tr>
-        <tr><td>Recolección y avisos de agua</td><td>70 % recibe avisos de forma tardía</td><td>Alerta comunitaria en Inicio, tarjeta de próxima recolección, calendario mensual y guía de residuos en modal.</td></tr>
-        <tr><td>Reportes de incidencias</td><td>75 % desconoce cómo reportar con ubicación</td><td>Formulario en <code>reporte.html</code> con categorías, foto, captura automática de GPS y visualización en <code>mapa.html</code>.</td></tr>
-        <tr><td>Noticias y reuniones</td><td>80 % desea consultar avisos filtrados por tema</td><td>Buscador, chips por tipo, categoría y favoritos en <code>novedades.html</code>; confirmación y propuestas en <code>reuniones.html</code>.</td></tr>
-        <tr><td>Comercio local</td><td>65 % interesado en productos y ofertas de la zona</td><td>Catálogo de productos locales de Olá con carrito dinámico en <code>tienda.html</code> y promociones vigentes en Inicio.</td></tr>
-        <tr><td>Orientación al usuario</td><td>90 % prefiere ayuda guiada dentro del sitio</td><td>Chatbot flotante disponible en todo el sitio público y preguntas frecuentes desplegables en <code>contacto.html</code>.</td></tr>
+        <tr><td>Disponibilidad de <em>smartphone</em></td><td><strong>Sí: 24 (86 %)</strong> · No: 4 (14 %)</td><td>Diseño <em>mobile-first</em> con menú hamburguesa y barra inferior fija, junto con adaptación a escritorio (<code>&gt;= 900px</code>).</td></tr>
+        <tr><td>Uso frecuente de aplicaciones móviles</td><td><strong>Sí: 23 (82 %)</strong> · No: 5 (18 %)</td><td>Navegación intuitiva con íconos claros, accesos rápidos en Inicio y orientación guiada mediante chatbot.</td></tr>
+        <tr><td>Medios actuales de comunicación</td><td><strong>WhatsApp y Facebook</strong> (predominantes)</td><td>Centralizar comunicados oficiales en un portal único con buscador, chips por tipo, categoría y favoritos.</td></tr>
+        <tr><td>Percepción municipal y recolección</td><td>Información adecuada solo <em>en algunas ocasiones</em></td><td>Alerta comunitaria en Inicio, tarjeta de próxima recolección, calendario mensual y guía de residuos en modal.</td></tr>
+        <tr><td>Reportes y comercio local</td><td>Falta de canal de reportes y vitrina local</td><td>Formulario con GPS y foto (<code>reporte.html</code>), mapa interactivo (<code>mapa.html</code>), tienda local y promociones vigentes.</td></tr>
       </tbody>
     </table>
-    <p>El diagnóstico confirmó que el público beneficiario —residentes del distrito, emprendedores/productores y administradores comunitarios— requiere una interfaz ligera desde el celular y con actualización inmediata de contenidos.</p>
+    <p>El diagnóstico confirmó que el 86 % dispone de teléfono inteligente y el 82 % usa aplicaciones con frecuencia, validando la pertinencia de una plataforma web responsiva para residentes, productores y administradores comunitarios.</p>
 
     <!-- 9. REQUERIMIENTOS -->
     <h2 class="seccion">9. Requerimientos de la plataforma</h2>
@@ -356,11 +355,15 @@
     <!-- 17. REFERENCIAS APA 7 -->
     <h2 class="seccion">17. Referencias bibliográficas (APA, séptima edición)</h2>
     <div class="apa">
+      <p>CivicPlus. (2026). <em>SeeClickFix 311 CRM request management software for government</em>. https://www.civicplus.com/seeclickfix-311-crm/</p>
       <p>MDN Web Docs. (2024a). <em>CSS: Cascading Style Sheets — Flexbox and Grid Layout</em>. Mozilla Foundation. https://developer.mozilla.org/en-US/docs/Web/CSS</p>
       <p>MDN Web Docs. (2024b). <em>JavaScript Guide &amp; Web APIs (DOM, Geolocation, Intersection Observer)</em>. Mozilla Foundation. https://developer.mozilla.org/en-US/docs/Web/JavaScript</p>
       <p>MDN Web Docs. (2024c). <em>Web Storage API: localStorage y sessionStorage</em>. Mozilla Foundation. https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API</p>
+      <p>mySociety. (2026). <em>FixMyStreet platform</em>. https://www.fixmystreet.com/</p>
       <p>Nielsen, J. (2020). <em>10 usability heuristics for user interface design</em>. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/</p>
+      <p>Open311. (2026). <em>What is Open311?</em> https://www.open311.org/learn/</p>
       <p>Organización de los Estados Americanos. (2020). <em>Guía práctica de gobierno abierto municipal y participación ciudadana</em>. OEA. https://www.oas.org/</p>
+      <p>Quesada, G., González, A., &amp; Santana, D. (2026). <em>Propuesta de diseño de un Sistema Comunitario Digital</em>. Jornada de Iniciación Científica (JIC-Nacional 2026), Universidad Tecnológica de Panamá.</p>
       <p>Universidad Tecnológica de Panamá. (2026). <em>Guía de proyecto semestral: Desarrollo de Software V (FC-FISC-1-8-2016)</em>. Facultad de Ingeniería de Sistemas Computacionales.</p>
       <p>World Wide Web Consortium. (2021). <em>HTML Living Standard: Semantics, structure, and APIs of HTML documents</em>. W3C / WHATWG. https://html.spec.whatwg.org/</p>
     </div>

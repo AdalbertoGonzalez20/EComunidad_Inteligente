@@ -7,7 +7,7 @@
 
 ## 1. Nombre, propósito y alcance de la plataforma
 * **Nombre:** **Comunidad Inteligente** (identidad local: *Conectados Distrito Olá*).
-* **Propósito:** Proveer una plataforma web interactiva y responsiva que integre información comunitaria, avisos de servicios públicos, gestión de reportes ciudadanos, participación en reuniones, comercio de productos locales, educación ambiental mediante juego interactivo y un Sistema de Gestión de Contenidos (CMS).
+* **Propósito:** Proveer una plataforma web interactiva y responsiva que integre información comunitaria, avisos de servicios públicos, gestión de reportes ciudadanos, participación en reuniones, comercio de productos locales, educación ambiental mediante juego interactivo y un Sistema de Gestión de Contenidos (CMS). Este desarrollo transforma en un sistema funcional los prototipos iniciales diseñados en **Figma** durante la investigación previa (*Sistema Comunitario Digital*, JIC-Nacional 2026).
 * **Alcance:** Plataforma web *client-side* construida con HTML5, CSS3 y JavaScript puro, con almacenamiento persistente en `localStorage` y manejo de sesión en `sessionStorage`, operable localmente o mediante cualquier servidor web estático sin dependencia de base de datos externa.
 
 ---
